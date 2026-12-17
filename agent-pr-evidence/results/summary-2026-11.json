@@ -1,0 +1,4071 @@
+{
+ "generated_at": "2026-11-10T04:21:15+00:00",
+ "protocol": "PROTOCOL-2026-11.md",
+ "window": [
+  "2026-10-01",
+  "2026-10-25"
+ ],
+ "strata": {
+  "claude": {
+   "query": "\"Generated with Claude Code\"",
+   "candidates": 19750,
+   "visited": 1130,
+   "eligible": 1083,
+   "primary_ids": 300,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1083,
+    "fork": 36,
+    "draft": 7,
+    "archived": 4
+   },
+   "all": {
+    "n": 300,
+    "repos": 295,
+    "request": {
+     "k": 46,
+     "n": 300,
+     "p": 0.1533,
+     "lo": 0.117,
+     "hi": 0.1985
+    },
+    "linked_issue": {
+     "k": 30,
+     "n": 300,
+     "p": 0.1,
+     "lo": 0.0709,
+     "hi": 0.1392
+    },
+    "closing_keyword": {
+     "k": 34,
+     "n": 300,
+     "p": 0.1133,
+     "lo": 0.0822,
+     "hi": 0.1542
+    },
+    "tracker_link": {
+     "k": 11,
+     "n": 300,
+     "p": 0.0367,
+     "lo": 0.0206,
+     "hi": 0.0645
+    },
+    "quoted_task": {
+     "k": 3,
+     "n": 300,
+     "p": 0.01,
+     "lo": 0.0034,
+     "hi": 0.029
+    },
+    "tests": {
+     "k": 198,
+     "n": 300,
+     "p": 0.66,
+     "lo": 0.6047,
+     "hi": 0.7113
+    },
+    "test_named": {
+     "k": 146,
+     "n": 300,
+     "p": 0.4867,
+     "lo": 0.4306,
+     "hi": 0.543
+    },
+    "test_named_strict": {
+     "k": 137,
+     "n": 300,
+     "p": 0.4567,
+     "lo": 0.4012,
+     "hi": 0.5132
+    },
+    "test_file_diff": {
+     "k": 178,
+     "n": 300,
+     "p": 0.5933,
+     "lo": 0.5369,
+     "hi": 0.6474
+    },
+    "test_section": {
+     "k": 100,
+     "n": 300,
+     "p": 0.3333,
+     "lo": 0.2824,
+     "hi": 0.3885
+    },
+    "body_link": {
+     "k": 53,
+     "n": 300,
+     "p": 0.1767,
+     "lo": 0.1377,
+     "hi": 0.2238
+    },
+    "any_link": {
+     "k": 54,
+     "n": 300,
+     "p": 0.18,
+     "lo": 0.1407,
+     "hi": 0.2274
+    },
+    "human_feedback": {
+     "k": 23,
+     "n": 300,
+     "p": 0.0767,
+     "lo": 0.0516,
+     "hi": 0.1124
+    },
+    "automated_feedback": {
+     "k": 103,
+     "n": 300,
+     "p": 0.3433,
+     "lo": 0.2919,
+     "hi": 0.3987
+    },
+    "author_response": {
+     "k": 12,
+     "n": 23,
+     "p": 0.5217,
+     "lo": 0.3296,
+     "hi": 0.7076
+    },
+    "author_thread_reply": {
+     "k": 5,
+     "n": 8,
+     "p": 0.625,
+     "lo": 0.3057,
+     "hi": 0.8632
+    },
+    "author_response_or_commit": {
+     "k": 15,
+     "n": 23,
+     "p": 0.6522,
+     "lo": 0.4489,
+     "hi": 0.8119
+    },
+    "author_response_automated": {
+     "k": 31,
+     "n": 103,
+     "p": 0.301,
+     "lo": 0.2209,
+     "hi": 0.3954
+    },
+    "body_pre_feedback": {
+     "k": 291,
+     "n": 300,
+     "p": 0.97,
+     "lo": 0.944,
+     "hi": 0.9841
+    },
+    "files_truncated": {
+     "k": 10,
+     "n": 300,
+     "p": 0.0333,
+     "lo": 0.0182,
+     "hi": 0.0603
+    },
+    "human_review": {
+     "k": 36,
+     "n": 300,
+     "p": 0.12,
+     "lo": 0.088,
+     "hi": 0.1617
+    },
+    "ai_review": {
+     "k": 45,
+     "n": 300,
+     "p": 0.15,
+     "lo": 0.114,
+     "hi": 0.1948
+    },
+    "merged_14d": {
+     "k": 274,
+     "n": 300,
+     "p": 0.9133,
+     "lo": 0.876,
+     "hi": 0.9402
+    },
+    "merged_without_human_review": {
+     "k": 241,
+     "n": 300,
+     "p": 0.8033,
+     "lo": 0.7546,
+     "hi": 0.8444
+    },
+    "human_touch": {
+     "k": 63,
+     "n": 300,
+     "p": 0.21,
+     "lo": 0.1677,
+     "hi": 0.2596
+    },
+    "proxy_count": {
+     "0": 71,
+     "1": 166,
+     "2": 58,
+     "3": 5
+    },
+    "size_band": {
+     "L": 118,
+     "M": 122,
+     "S": 60
+    },
+    "tool_mix": {
+     "claude": 300
+    },
+    "review_class": {
+     "ai_only": 34,
+     "none": 230,
+     "human": 36
+    }
+   }
+  },
+  "claude_web": {
+   "query": "\"claude.ai/code/session\"",
+   "candidates": 19955,
+   "visited": 1750,
+   "eligible": 1662,
+   "primary_ids": 300,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1662,
+    "archived": 10,
+    "draft": 30,
+    "fork": 45,
+    "missing": 3
+   },
+   "all": {
+    "n": 300,
+    "repos": 277,
+    "request": {
+     "k": 31,
+     "n": 300,
+     "p": 0.1033,
+     "lo": 0.0738,
+     "hi": 0.1429
+    },
+    "linked_issue": {
+     "k": 22,
+     "n": 300,
+     "p": 0.0733,
+     "lo": 0.0489,
+     "hi": 0.1085
+    },
+    "closing_keyword": {
+     "k": 26,
+     "n": 300,
+     "p": 0.0867,
+     "lo": 0.0598,
+     "hi": 0.124
+    },
+    "tracker_link": {
+     "k": 5,
+     "n": 300,
+     "p": 0.0167,
+     "lo": 0.0071,
+     "hi": 0.0384
+    },
+    "quoted_task": {
+     "k": 0,
+     "n": 300,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0126
+    },
+    "tests": {
+     "k": 194,
+     "n": 300,
+     "p": 0.6467,
+     "lo": 0.591,
+     "hi": 0.6986
+    },
+    "test_named": {
+     "k": 133,
+     "n": 300,
+     "p": 0.4433,
+     "lo": 0.3882,
+     "hi": 0.4999
+    },
+    "test_named_strict": {
+     "k": 130,
+     "n": 300,
+     "p": 0.4333,
+     "lo": 0.3785,
+     "hi": 0.4899
+    },
+    "test_file_diff": {
+     "k": 172,
+     "n": 300,
+     "p": 0.5733,
+     "lo": 0.5168,
+     "hi": 0.628
+    },
+    "test_section": {
+     "k": 78,
+     "n": 300,
+     "p": 0.26,
+     "lo": 0.2136,
+     "hi": 0.3124
+    },
+    "body_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "human_feedback": {
+     "k": 20,
+     "n": 300,
+     "p": 0.0667,
+     "lo": 0.0436,
+     "hi": 0.1007
+    },
+    "automated_feedback": {
+     "k": 129,
+     "n": 300,
+     "p": 0.43,
+     "lo": 0.3752,
+     "hi": 0.4866
+    },
+    "author_response": {
+     "k": 9,
+     "n": 20,
+     "p": 0.45,
+     "lo": 0.2582,
+     "hi": 0.6579
+    },
+    "author_thread_reply": {
+     "k": 6,
+     "n": 7,
+     "p": 0.8571,
+     "lo": 0.4869,
+     "hi": 0.9743
+    },
+    "author_response_or_commit": {
+     "k": 11,
+     "n": 20,
+     "p": 0.55,
+     "lo": 0.3421,
+     "hi": 0.7418
+    },
+    "author_response_automated": {
+     "k": 37,
+     "n": 129,
+     "p": 0.2868,
+     "lo": 0.2158,
+     "hi": 0.3701
+    },
+    "body_pre_feedback": {
+     "k": 291,
+     "n": 300,
+     "p": 0.97,
+     "lo": 0.944,
+     "hi": 0.9841
+    },
+    "files_truncated": {
+     "k": 10,
+     "n": 300,
+     "p": 0.0333,
+     "lo": 0.0182,
+     "hi": 0.0603
+    },
+    "human_review": {
+     "k": 26,
+     "n": 300,
+     "p": 0.0867,
+     "lo": 0.0598,
+     "hi": 0.124
+    },
+    "ai_review": {
+     "k": 34,
+     "n": 300,
+     "p": 0.1133,
+     "lo": 0.0822,
+     "hi": 0.1542
+    },
+    "merged_14d": {
+     "k": 282,
+     "n": 300,
+     "p": 0.94,
+     "lo": 0.9072,
+     "hi": 0.9617
+    },
+    "merged_without_human_review": {
+     "k": 258,
+     "n": 300,
+     "p": 0.86,
+     "lo": 0.8162,
+     "hi": 0.8947
+    },
+    "human_touch": {
+     "k": 36,
+     "n": 300,
+     "p": 0.12,
+     "lo": 0.088,
+     "hi": 0.1617
+    },
+    "proxy_count": {
+     "1": 100,
+     "2": 175,
+     "3": 25
+    },
+    "size_band": {
+     "L": 99,
+     "M": 129,
+     "S": 72
+    },
+    "tool_mix": {
+     "claude": 300
+    },
+    "review_class": {
+     "none": 248,
+     "ai_only": 26,
+     "human": 26
+    }
+   }
+  },
+  "entire": {
+   "query": "\"entire.io/gh\" -org:entireio",
+   "candidates": 2460,
+   "visited": 2460,
+   "eligible": 325,
+   "primary_ids": 138,
+   "exhausted": true,
+   "funnel": {
+    "ok": 325,
+    "archived": 8,
+    "repo_cap": 1979,
+    "fork": 124,
+    "draft": 24
+   },
+   "all": {
+    "n": 138,
+    "repos": 39,
+    "request": {
+     "k": 22,
+     "n": 138,
+     "p": 0.1594,
+     "lo": 0.1077,
+     "hi": 0.2296
+    },
+    "linked_issue": {
+     "k": 8,
+     "n": 138,
+     "p": 0.058,
+     "lo": 0.0297,
+     "hi": 0.1102
+    },
+    "closing_keyword": {
+     "k": 11,
+     "n": 138,
+     "p": 0.0797,
+     "lo": 0.0451,
+     "hi": 0.1371
+    },
+    "tracker_link": {
+     "k": 11,
+     "n": 138,
+     "p": 0.0797,
+     "lo": 0.0451,
+     "hi": 0.1371
+    },
+    "quoted_task": {
+     "k": 0,
+     "n": 138,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0271
+    },
+    "tests": {
+     "k": 64,
+     "n": 138,
+     "p": 0.4638,
+     "lo": 0.3827,
+     "hi": 0.5468
+    },
+    "test_named": {
+     "k": 35,
+     "n": 138,
+     "p": 0.2536,
+     "lo": 0.1884,
+     "hi": 0.3322
+    },
+    "test_named_strict": {
+     "k": 34,
+     "n": 138,
+     "p": 0.2464,
+     "lo": 0.182,
+     "hi": 0.3245
+    },
+    "test_file_diff": {
+     "k": 55,
+     "n": 138,
+     "p": 0.3986,
+     "lo": 0.3207,
+     "hi": 0.4819
+    },
+    "test_section": {
+     "k": 39,
+     "n": 138,
+     "p": 0.2826,
+     "lo": 0.2142,
+     "hi": 0.3628
+    },
+    "body_link": {
+     "k": 138,
+     "n": 138,
+     "p": 1.0,
+     "lo": 0.9729,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 138,
+     "n": 138,
+     "p": 1.0,
+     "lo": 0.9729,
+     "hi": 1.0
+    },
+    "human_feedback": {
+     "k": 4,
+     "n": 138,
+     "p": 0.029,
+     "lo": 0.0113,
+     "hi": 0.0722
+    },
+    "automated_feedback": {
+     "k": 96,
+     "n": 138,
+     "p": 0.6957,
+     "lo": 0.6144,
+     "hi": 0.7663
+    },
+    "author_response": {
+     "k": 4,
+     "n": 4,
+     "p": 1.0,
+     "lo": 0.5101,
+     "hi": 1.0
+    },
+    "author_thread_reply": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "author_response_or_commit": {
+     "k": 4,
+     "n": 4,
+     "p": 1.0,
+     "lo": 0.5101,
+     "hi": 1.0
+    },
+    "author_response_automated": {
+     "k": 36,
+     "n": 96,
+     "p": 0.375,
+     "lo": 0.2847,
+     "hi": 0.4749
+    },
+    "body_pre_feedback": {
+     "k": 135,
+     "n": 138,
+     "p": 0.9783,
+     "lo": 0.938,
+     "hi": 0.9926
+    },
+    "files_truncated": {
+     "k": 3,
+     "n": 138,
+     "p": 0.0217,
+     "lo": 0.0074,
+     "hi": 0.062
+    },
+    "human_review": {
+     "k": 14,
+     "n": 138,
+     "p": 0.1014,
+     "lo": 0.0614,
+     "hi": 0.1631
+    },
+    "ai_review": {
+     "k": 65,
+     "n": 138,
+     "p": 0.471,
+     "lo": 0.3896,
+     "hi": 0.5539
+    },
+    "merged_14d": {
+     "k": 132,
+     "n": 138,
+     "p": 0.9565,
+     "lo": 0.9084,
+     "hi": 0.9799
+    },
+    "merged_without_human_review": {
+     "k": 119,
+     "n": 138,
+     "p": 0.8623,
+     "lo": 0.795,
+     "hi": 0.9101
+    },
+    "human_touch": {
+     "k": 25,
+     "n": 138,
+     "p": 0.1812,
+     "lo": 0.1258,
+     "hi": 0.2538
+    },
+    "proxy_count": {
+     "1": 59,
+     "2": 72,
+     "3": 7
+    },
+    "size_band": {
+     "L": 44,
+     "M": 59,
+     "S": 35
+    },
+    "tool_mix": {
+     "claude": 54,
+     "entire_only": 77,
+     "cursor": 7
+    },
+    "review_class": {
+     "ai_only": 55,
+     "none": 69,
+     "human": 14
+    }
+   }
+  },
+  "cursor": {
+   "query": "\"cursor.com/agents\"",
+   "candidates": 17173,
+   "visited": 2678,
+   "eligible": 1966,
+   "primary_ids": 300,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1966,
+    "fork": 140,
+    "draft": 533,
+    "archived": 5,
+    "repo_cap": 34
+   },
+   "all": {
+    "n": 300,
+    "repos": 233,
+    "request": {
+     "k": 34,
+     "n": 300,
+     "p": 0.1133,
+     "lo": 0.0822,
+     "hi": 0.1542
+    },
+    "linked_issue": {
+     "k": 23,
+     "n": 300,
+     "p": 0.0767,
+     "lo": 0.0516,
+     "hi": 0.1124
+    },
+    "closing_keyword": {
+     "k": 25,
+     "n": 300,
+     "p": 0.0833,
+     "lo": 0.0571,
+     "hi": 0.1201
+    },
+    "tracker_link": {
+     "k": 11,
+     "n": 300,
+     "p": 0.0367,
+     "lo": 0.0206,
+     "hi": 0.0645
+    },
+    "quoted_task": {
+     "k": 0,
+     "n": 300,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0126
+    },
+    "tests": {
+     "k": 209,
+     "n": 300,
+     "p": 0.6967,
+     "lo": 0.6424,
+     "hi": 0.7459
+    },
+    "test_named": {
+     "k": 152,
+     "n": 300,
+     "p": 0.5067,
+     "lo": 0.4504,
+     "hi": 0.5628
+    },
+    "test_named_strict": {
+     "k": 141,
+     "n": 300,
+     "p": 0.47,
+     "lo": 0.4143,
+     "hi": 0.5265
+    },
+    "test_file_diff": {
+     "k": 186,
+     "n": 300,
+     "p": 0.62,
+     "lo": 0.5639,
+     "hi": 0.6731
+    },
+    "test_section": {
+     "k": 152,
+     "n": 300,
+     "p": 0.5067,
+     "lo": 0.4504,
+     "hi": 0.5628
+    },
+    "body_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "human_feedback": {
+     "k": 12,
+     "n": 300,
+     "p": 0.04,
+     "lo": 0.023,
+     "hi": 0.0686
+    },
+    "automated_feedback": {
+     "k": 160,
+     "n": 300,
+     "p": 0.5333,
+     "lo": 0.4768,
+     "hi": 0.589
+    },
+    "author_response": {
+     "k": 3,
+     "n": 12,
+     "p": 0.25,
+     "lo": 0.0889,
+     "hi": 0.5323
+    },
+    "author_thread_reply": {
+     "k": 0,
+     "n": 6,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.3903
+    },
+    "author_response_or_commit": {
+     "k": 8,
+     "n": 12,
+     "p": 0.6667,
+     "lo": 0.3906,
+     "hi": 0.8619
+    },
+    "author_response_automated": {
+     "k": 25,
+     "n": 160,
+     "p": 0.1562,
+     "lo": 0.1081,
+     "hi": 0.2205
+    },
+    "body_pre_feedback": {
+     "k": 293,
+     "n": 300,
+     "p": 0.9767,
+     "lo": 0.9526,
+     "hi": 0.9887
+    },
+    "files_truncated": {
+     "k": 8,
+     "n": 300,
+     "p": 0.0267,
+     "lo": 0.0136,
+     "hi": 0.0517
+    },
+    "human_review": {
+     "k": 19,
+     "n": 300,
+     "p": 0.0633,
+     "lo": 0.0409,
+     "hi": 0.0968
+    },
+    "ai_review": {
+     "k": 67,
+     "n": 300,
+     "p": 0.2233,
+     "lo": 0.1799,
+     "hi": 0.2738
+    },
+    "merged_14d": {
+     "k": 277,
+     "n": 300,
+     "p": 0.9233,
+     "lo": 0.8876,
+     "hi": 0.9484
+    },
+    "merged_without_human_review": {
+     "k": 261,
+     "n": 300,
+     "p": 0.87,
+     "lo": 0.8272,
+     "hi": 0.9034
+    },
+    "human_touch": {
+     "k": 36,
+     "n": 300,
+     "p": 0.12,
+     "lo": 0.088,
+     "hi": 0.1617
+    },
+    "proxy_count": {
+     "1": 86,
+     "2": 185,
+     "3": 29
+    },
+    "size_band": {
+     "L": 132,
+     "M": 116,
+     "S": 52
+    },
+    "tool_mix": {
+     "cursor": 300
+    },
+    "review_class": {
+     "none": 223,
+     "ai_only": 58,
+     "human": 19
+    }
+   }
+  },
+  "codex": {
+   "query": "\"chatgpt.com/codex\"",
+   "candidates": 386,
+   "visited": 386,
+   "eligible": 61,
+   "primary_ids": 13,
+   "exhausted": true,
+   "funnel": {
+    "ok": 61,
+    "repo_cap": 285,
+    "draft": 5,
+    "fork": 35
+   },
+   "all": {
+    "n": 13,
+    "repos": 6,
+    "request": {
+     "k": 3,
+     "n": 13,
+     "p": 0.2308,
+     "lo": 0.0818,
+     "hi": 0.5026
+    },
+    "linked_issue": {
+     "k": 2,
+     "n": 13,
+     "p": 0.1538,
+     "lo": 0.0433,
+     "hi": 0.4223
+    },
+    "closing_keyword": {
+     "k": 2,
+     "n": 13,
+     "p": 0.1538,
+     "lo": 0.0433,
+     "hi": 0.4223
+    },
+    "tracker_link": {
+     "k": 1,
+     "n": 13,
+     "p": 0.0769,
+     "lo": 0.0137,
+     "hi": 0.3331
+    },
+    "quoted_task": {
+     "k": 0,
+     "n": 13,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2281
+    },
+    "tests": {
+     "k": 7,
+     "n": 13,
+     "p": 0.5385,
+     "lo": 0.2914,
+     "hi": 0.7679
+    },
+    "test_named": {
+     "k": 6,
+     "n": 13,
+     "p": 0.4615,
+     "lo": 0.2321,
+     "hi": 0.7086
+    },
+    "test_named_strict": {
+     "k": 6,
+     "n": 13,
+     "p": 0.4615,
+     "lo": 0.2321,
+     "hi": 0.7086
+    },
+    "test_file_diff": {
+     "k": 3,
+     "n": 13,
+     "p": 0.2308,
+     "lo": 0.0818,
+     "hi": 0.5026
+    },
+    "test_section": {
+     "k": 5,
+     "n": 13,
+     "p": 0.3846,
+     "lo": 0.1771,
+     "hi": 0.6448
+    },
+    "body_link": {
+     "k": 13,
+     "n": 13,
+     "p": 1.0,
+     "lo": 0.7719,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 13,
+     "n": 13,
+     "p": 1.0,
+     "lo": 0.7719,
+     "hi": 1.0
+    },
+    "human_feedback": {
+     "k": 1,
+     "n": 13,
+     "p": 0.0769,
+     "lo": 0.0137,
+     "hi": 0.3331
+    },
+    "automated_feedback": {
+     "k": 9,
+     "n": 13,
+     "p": 0.6923,
+     "lo": 0.4237,
+     "hi": 0.8732
+    },
+    "author_response": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.7935
+    },
+    "author_thread_reply": null,
+    "author_response_or_commit": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.7935
+    },
+    "author_response_automated": {
+     "k": 2,
+     "n": 9,
+     "p": 0.2222,
+     "lo": 0.0632,
+     "hi": 0.5474
+    },
+    "body_pre_feedback": {
+     "k": 13,
+     "n": 13,
+     "p": 1.0,
+     "lo": 0.7719,
+     "hi": 1.0
+    },
+    "files_truncated": {
+     "k": 0,
+     "n": 13,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2281
+    },
+    "human_review": {
+     "k": 0,
+     "n": 13,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2281
+    },
+    "ai_review": {
+     "k": 7,
+     "n": 13,
+     "p": 0.5385,
+     "lo": 0.2914,
+     "hi": 0.7679
+    },
+    "merged_14d": {
+     "k": 7,
+     "n": 13,
+     "p": 0.5385,
+     "lo": 0.2914,
+     "hi": 0.7679
+    },
+    "merged_without_human_review": {
+     "k": 7,
+     "n": 13,
+     "p": 0.5385,
+     "lo": 0.2914,
+     "hi": 0.7679
+    },
+    "human_touch": {
+     "k": 5,
+     "n": 13,
+     "p": 0.3846,
+     "lo": 0.1771,
+     "hi": 0.6448
+    },
+    "proxy_count": {
+     "1": 6,
+     "2": 4,
+     "3": 3
+    },
+    "size_band": {
+     "L": 2,
+     "M": 9,
+     "S": 2
+    },
+    "tool_mix": {
+     "codex": 12,
+     "cursor": 1
+    },
+    "review_class": {
+     "none": 6,
+     "ai_only": 7
+    }
+   }
+  },
+  "copilot": {
+   "query": "author:app/copilot-swe-agent",
+   "candidates": 8283,
+   "visited": 2245,
+   "eligible": 1517,
+   "primary_ids": 300,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1517,
+    "fork": 158,
+    "draft": 499,
+    "repo_cap": 68,
+    "archived": 3
+   },
+   "all": {
+    "n": 300,
+    "repos": 235,
+    "request": {
+     "k": 124,
+     "n": 300,
+     "p": 0.4133,
+     "lo": 0.359,
+     "hi": 0.4698
+    },
+    "linked_issue": {
+     "k": 108,
+     "n": 300,
+     "p": 0.36,
+     "lo": 0.3078,
+     "hi": 0.4158
+    },
+    "closing_keyword": {
+     "k": 109,
+     "n": 300,
+     "p": 0.3633,
+     "lo": 0.311,
+     "hi": 0.4192
+    },
+    "tracker_link": {
+     "k": 4,
+     "n": 300,
+     "p": 0.0133,
+     "lo": 0.0052,
+     "hi": 0.0338
+    },
+    "quoted_task": {
+     "k": 11,
+     "n": 300,
+     "p": 0.0367,
+     "lo": 0.0206,
+     "hi": 0.0645
+    },
+    "tests": {
+     "k": 119,
+     "n": 300,
+     "p": 0.3967,
+     "lo": 0.343,
+     "hi": 0.453
+    },
+    "test_named": {
+     "k": 44,
+     "n": 300,
+     "p": 0.1467,
+     "lo": 0.1111,
+     "hi": 0.1912
+    },
+    "test_named_strict": {
+     "k": 42,
+     "n": 300,
+     "p": 0.14,
+     "lo": 0.1053,
+     "hi": 0.1838
+    },
+    "test_file_diff": {
+     "k": 104,
+     "n": 300,
+     "p": 0.3467,
+     "lo": 0.2951,
+     "hi": 0.4022
+    },
+    "test_section": {
+     "k": 18,
+     "n": 300,
+     "p": 0.06,
+     "lo": 0.0383,
+     "hi": 0.0928
+    },
+    "body_link": {
+     "k": 0,
+     "n": 300,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0126
+    },
+    "any_link": {
+     "k": 1,
+     "n": 300,
+     "p": 0.0033,
+     "lo": 0.0006,
+     "hi": 0.0186
+    },
+    "human_feedback": {
+     "k": 86,
+     "n": 300,
+     "p": 0.2867,
+     "lo": 0.2384,
+     "hi": 0.3403
+    },
+    "automated_feedback": {
+     "k": 142,
+     "n": 300,
+     "p": 0.4733,
+     "lo": 0.4175,
+     "hi": 0.5298
+    },
+    "author_response": {
+     "k": 48,
+     "n": 86,
+     "p": 0.5581,
+     "lo": 0.4529,
+     "hi": 0.6584
+    },
+    "author_thread_reply": {
+     "k": 16,
+     "n": 33,
+     "p": 0.4848,
+     "lo": 0.325,
+     "hi": 0.6478
+    },
+    "author_response_or_commit": {
+     "k": 69,
+     "n": 86,
+     "p": 0.8023,
+     "lo": 0.706,
+     "hi": 0.8728
+    },
+    "author_response_automated": {
+     "k": 28,
+     "n": 142,
+     "p": 0.1972,
+     "lo": 0.1401,
+     "hi": 0.2702
+    },
+    "body_pre_feedback": {
+     "k": 285,
+     "n": 300,
+     "p": 0.95,
+     "lo": 0.9192,
+     "hi": 0.9695
+    },
+    "files_truncated": {
+     "k": 2,
+     "n": 300,
+     "p": 0.0067,
+     "lo": 0.0018,
+     "hi": 0.024
+    },
+    "human_review": {
+     "k": 153,
+     "n": 300,
+     "p": 0.51,
+     "lo": 0.4537,
+     "hi": 0.5661
+    },
+    "ai_review": {
+     "k": 89,
+     "n": 300,
+     "p": 0.2967,
+     "lo": 0.2478,
+     "hi": 0.3507
+    },
+    "merged_14d": {
+     "k": 273,
+     "n": 300,
+     "p": 0.91,
+     "lo": 0.8722,
+     "hi": 0.9374
+    },
+    "merged_without_human_review": {
+     "k": 135,
+     "n": 300,
+     "p": 0.45,
+     "lo": 0.3947,
+     "hi": 0.5066
+    },
+    "human_touch": {
+     "k": 288,
+     "n": 300,
+     "p": 0.96,
+     "lo": 0.9314,
+     "hi": 0.977
+    },
+    "proxy_count": {
+     "0": 116,
+     "1": 125,
+     "2": 59
+    },
+    "size_band": {
+     "L": 43,
+     "M": 108,
+     "S": 149
+    },
+    "tool_mix": {
+     "copilot": 300
+    },
+    "review_class": {
+     "human": 153,
+     "none": 114,
+     "ai_only": 33
+    }
+   }
+  },
+  "devin": {
+   "query": "author:app/devin-ai-integration",
+   "candidates": 6492,
+   "visited": 2563,
+   "eligible": 1519,
+   "primary_ids": 300,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1519,
+    "fork": 301,
+    "draft": 33,
+    "repo_cap": 709,
+    "archived": 1
+   },
+   "all": {
+    "n": 300,
+    "repos": 155,
+    "request": {
+     "k": 37,
+     "n": 300,
+     "p": 0.1233,
+     "lo": 0.0908,
+     "hi": 0.1654
+    },
+    "linked_issue": {
+     "k": 8,
+     "n": 300,
+     "p": 0.0267,
+     "lo": 0.0136,
+     "hi": 0.0517
+    },
+    "closing_keyword": {
+     "k": 18,
+     "n": 300,
+     "p": 0.06,
+     "lo": 0.0383,
+     "hi": 0.0928
+    },
+    "tracker_link": {
+     "k": 20,
+     "n": 300,
+     "p": 0.0667,
+     "lo": 0.0436,
+     "hi": 0.1007
+    },
+    "quoted_task": {
+     "k": 4,
+     "n": 300,
+     "p": 0.0133,
+     "lo": 0.0052,
+     "hi": 0.0338
+    },
+    "tests": {
+     "k": 186,
+     "n": 300,
+     "p": 0.62,
+     "lo": 0.5639,
+     "hi": 0.6731
+    },
+    "test_named": {
+     "k": 143,
+     "n": 300,
+     "p": 0.4767,
+     "lo": 0.4208,
+     "hi": 0.5331
+    },
+    "test_named_strict": {
+     "k": 143,
+     "n": 300,
+     "p": 0.4767,
+     "lo": 0.4208,
+     "hi": 0.5331
+    },
+    "test_file_diff": {
+     "k": 153,
+     "n": 300,
+     "p": 0.51,
+     "lo": 0.4537,
+     "hi": 0.5661
+    },
+    "test_section": {
+     "k": 76,
+     "n": 300,
+     "p": 0.2533,
+     "lo": 0.2074,
+     "hi": 0.3055
+    },
+    "body_link": {
+     "k": 262,
+     "n": 300,
+     "p": 0.8733,
+     "lo": 0.8309,
+     "hi": 0.9063
+    },
+    "any_link": {
+     "k": 262,
+     "n": 300,
+     "p": 0.8733,
+     "lo": 0.8309,
+     "hi": 0.9063
+    },
+    "human_feedback": {
+     "k": 40,
+     "n": 300,
+     "p": 0.1333,
+     "lo": 0.0995,
+     "hi": 0.1765
+    },
+    "automated_feedback": {
+     "k": 146,
+     "n": 300,
+     "p": 0.4867,
+     "lo": 0.4306,
+     "hi": 0.543
+    },
+    "author_response": {
+     "k": 25,
+     "n": 40,
+     "p": 0.625,
+     "lo": 0.4703,
+     "hi": 0.7578
+    },
+    "author_thread_reply": {
+     "k": 12,
+     "n": 17,
+     "p": 0.7059,
+     "lo": 0.4687,
+     "hi": 0.8672
+    },
+    "author_response_or_commit": {
+     "k": 29,
+     "n": 40,
+     "p": 0.725,
+     "lo": 0.5717,
+     "hi": 0.8389
+    },
+    "author_response_automated": {
+     "k": 55,
+     "n": 146,
+     "p": 0.3767,
+     "lo": 0.3022,
+     "hi": 0.4575
+    },
+    "body_pre_feedback": {
+     "k": 272,
+     "n": 300,
+     "p": 0.9067,
+     "lo": 0.8684,
+     "hi": 0.9346
+    },
+    "files_truncated": {
+     "k": 4,
+     "n": 300,
+     "p": 0.0133,
+     "lo": 0.0052,
+     "hi": 0.0338
+    },
+    "human_review": {
+     "k": 84,
+     "n": 300,
+     "p": 0.28,
+     "lo": 0.2322,
+     "hi": 0.3333
+    },
+    "ai_review": {
+     "k": 45,
+     "n": 300,
+     "p": 0.15,
+     "lo": 0.114,
+     "hi": 0.1948
+    },
+    "merged_14d": {
+     "k": 244,
+     "n": 300,
+     "p": 0.8133,
+     "lo": 0.7654,
+     "hi": 0.8534
+    },
+    "merged_without_human_review": {
+     "k": 166,
+     "n": 300,
+     "p": 0.5533,
+     "lo": 0.4968,
+     "hi": 0.6086
+    },
+    "human_touch": {
+     "k": 199,
+     "n": 300,
+     "p": 0.6633,
+     "lo": 0.6081,
+     "hi": 0.7144
+    },
+    "proxy_count": {
+     "0": 13,
+     "1": 114,
+     "2": 148,
+     "3": 25
+    },
+    "size_band": {
+     "L": 102,
+     "M": 107,
+     "S": 91
+    },
+    "tool_mix": {
+     "devin": 300
+    },
+    "review_class": {
+     "none": 203,
+     "human": 84,
+     "ai_only": 13
+    }
+   }
+  }
+ },
+ "human_pooled": {
+  "n": 1050,
+  "repos": 835,
+  "request": {
+   "k": 136,
+   "n": 1050,
+   "p": 0.1295,
+   "lo": 0.1106,
+   "hi": 0.1512
+  },
+  "linked_issue": {
+   "k": 85,
+   "n": 1050,
+   "p": 0.081,
+   "lo": 0.0659,
+   "hi": 0.099
+  },
+  "closing_keyword": {
+   "k": 98,
+   "n": 1050,
+   "p": 0.0933,
+   "lo": 0.0772,
+   "hi": 0.1124
+  },
+  "tracker_link": {
+   "k": 39,
+   "n": 1050,
+   "p": 0.0371,
+   "lo": 0.0273,
+   "hi": 0.0504
+  },
+  "quoted_task": {
+   "k": 3,
+   "n": 1050,
+   "p": 0.0029,
+   "lo": 0.001,
+   "hi": 0.0084
+  },
+  "tests": {
+   "k": 671,
+   "n": 1050,
+   "p": 0.639,
+   "lo": 0.6095,
+   "hi": 0.6675
+  },
+  "test_named": {
+   "k": 472,
+   "n": 1050,
+   "p": 0.4495,
+   "lo": 0.4197,
+   "hi": 0.4797
+  },
+  "test_named_strict": {
+   "k": 448,
+   "n": 1050,
+   "p": 0.4267,
+   "lo": 0.3971,
+   "hi": 0.4568
+  },
+  "test_file_diff": {
+   "k": 593,
+   "n": 1050,
+   "p": 0.5648,
+   "lo": 0.5346,
+   "hi": 0.5945
+  },
+  "test_section": {
+   "k": 374,
+   "n": 1050,
+   "p": 0.3562,
+   "lo": 0.3278,
+   "hi": 0.3856
+  },
+  "body_link": {
+   "k": 803,
+   "n": 1050,
+   "p": 0.7648,
+   "lo": 0.7382,
+   "hi": 0.7894
+  },
+  "any_link": {
+   "k": 804,
+   "n": 1050,
+   "p": 0.7657,
+   "lo": 0.7392,
+   "hi": 0.7903
+  },
+  "human_feedback": {
+   "k": 60,
+   "n": 1050,
+   "p": 0.0571,
+   "lo": 0.0447,
+   "hi": 0.0729
+  },
+  "automated_feedback": {
+   "k": 497,
+   "n": 1050,
+   "p": 0.4733,
+   "lo": 0.4433,
+   "hi": 0.5036
+  },
+  "author_response": {
+   "k": 28,
+   "n": 60,
+   "p": 0.4667,
+   "lo": 0.3463,
+   "hi": 0.5911
+  },
+  "author_thread_reply": {
+   "k": 13,
+   "n": 23,
+   "p": 0.5652,
+   "lo": 0.3681,
+   "hi": 0.7437
+  },
+  "author_response_or_commit": {
+   "k": 38,
+   "n": 60,
+   "p": 0.6333,
+   "lo": 0.5068,
+   "hi": 0.7438
+  },
+  "author_response_automated": {
+   "k": 131,
+   "n": 497,
+   "p": 0.2636,
+   "lo": 0.2268,
+   "hi": 0.304
+  },
+  "body_pre_feedback": {
+   "k": 1022,
+   "n": 1050,
+   "p": 0.9733,
+   "lo": 0.9617,
+   "hi": 0.9815
+  },
+  "files_truncated": {
+   "k": 31,
+   "n": 1050,
+   "p": 0.0295,
+   "lo": 0.0209,
+   "hi": 0.0416
+  },
+  "human_review": {
+   "k": 95,
+   "n": 1050,
+   "p": 0.0905,
+   "lo": 0.0746,
+   "hi": 0.1094
+  },
+  "ai_review": {
+   "k": 218,
+   "n": 1050,
+   "p": 0.2076,
+   "lo": 0.1842,
+   "hi": 0.2332
+  },
+  "merged_14d": {
+   "k": 971,
+   "n": 1050,
+   "p": 0.9248,
+   "lo": 0.9072,
+   "hi": 0.9392
+  },
+  "merged_without_human_review": {
+   "k": 885,
+   "n": 1050,
+   "p": 0.8429,
+   "lo": 0.8196,
+   "hi": 0.8636
+  },
+  "human_touch": {
+   "k": 165,
+   "n": 1050,
+   "p": 0.1571,
+   "lo": 0.1364,
+   "hi": 0.1804
+  },
+  "proxy_count": {
+   "0": 71,
+   "1": 417,
+   "2": 493,
+   "3": 69
+  },
+  "size_band": {
+   "L": 394,
+   "M": 435,
+   "S": 221
+  },
+  "tool_mix": {
+   "claude": 653,
+   "entire_only": 77,
+   "cursor": 308,
+   "codex": 12
+  },
+  "review_class": {
+   "ai_only": 180,
+   "none": 775,
+   "human": 95
+  }
+ },
+ "profiles_human": {
+  "tests+body_link": 435,
+  "body_link": 273,
+  "tests": 135,
+  "none": 71,
+  "request+tests+body_link": 69,
+  "request+tests": 32,
+  "request+body_link": 26,
+  "request": 9
+ },
+ "rq3": {
+  "request/human_review": {
+   "pooled_stratum_adjusted": {
+    "diff": 0.1625,
+    "lo": 0.085,
+    "hi": 0.2449,
+    "n_with": 133,
+    "n_without": 904,
+    "p_with": 0.2331,
+    "p_without": 0.0708,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 829
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": 0.1679,
+    "lo": 0.0893,
+    "hi": 0.2419,
+    "n_with": 131,
+    "n_without": 846,
+    "p_with": 0.2366,
+    "p_without": 0.0662,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 774
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": 0.0894,
+     "lo": -0.0319,
+     "hi": 0.2162,
+     "n_with": 46,
+     "n_without": 254,
+     "p_with": 0.1957,
+     "p_without": 0.1063,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": 0.2271,
+     "lo": 0.0806,
+     "hi": 0.3913,
+     "n_with": 31,
+     "n_without": 269,
+     "p_with": 0.2903,
+     "p_without": 0.0632,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": 0.2578,
+     "lo": -0.0462,
+     "hi": 0.5078,
+     "n_with": 22,
+     "n_without": 116,
+     "p_with": 0.3182,
+     "p_without": 0.0603,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": 0.1276,
+     "lo": 0.0091,
+     "hi": 0.2647,
+     "n_with": 34,
+     "n_without": 266,
+     "p_with": 0.1765,
+     "p_without": 0.0489,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": null,
+    "copilot": {
+     "diff": 0.1617,
+     "lo": 0.0175,
+     "hi": 0.3029,
+     "n_with": 124,
+     "n_without": 176,
+     "p_with": 0.6048,
+     "p_without": 0.4432,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": 0.5747,
+     "lo": 0.3932,
+     "hi": 0.7404,
+     "n_with": 37,
+     "n_without": 263,
+     "p_with": 0.7838,
+     "p_without": 0.2091,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": 0.1128,
+    "lo": 0.0363,
+    "hi": 0.1917,
+    "n_with": 120,
+    "n_without": 889,
+    "p_with": 0.175,
+    "p_without": 0.0585,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 809
+   }
+  },
+  "request/human_touch": {
+   "pooled_stratum_adjusted": {
+    "diff": 0.1774,
+    "lo": 0.0908,
+    "hi": 0.263,
+    "n_with": 133,
+    "n_without": 904,
+    "p_with": 0.3158,
+    "p_without": 0.1305,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 829
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": 0.1823,
+    "lo": 0.0902,
+    "hi": 0.2723,
+    "n_with": 131,
+    "n_without": 846,
+    "p_with": 0.3206,
+    "p_without": 0.1253,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 774
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": 0.1114,
+     "lo": -0.0273,
+     "hi": 0.2607,
+     "n_with": 46,
+     "n_without": 254,
+     "p_with": 0.3043,
+     "p_without": 0.1929,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": 0.19,
+     "lo": 0.0382,
+     "hi": 0.3574,
+     "n_with": 31,
+     "n_without": 269,
+     "p_with": 0.2903,
+     "p_without": 0.1004,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": 0.3252,
+     "lo": 0.0226,
+     "hi": 0.5866,
+     "n_with": 22,
+     "n_without": 116,
+     "p_with": 0.4545,
+     "p_without": 0.1293,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": 0.1632,
+     "lo": 0.0081,
+     "hi": 0.3346,
+     "n_with": 34,
+     "n_without": 266,
+     "p_with": 0.2647,
+     "p_without": 0.1015,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": null,
+    "copilot": {
+     "diff": -0.0143,
+     "lo": -0.0684,
+     "hi": 0.0338,
+     "n_with": 124,
+     "n_without": 176,
+     "p_with": 0.9516,
+     "p_without": 0.9659,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": 0.1682,
+     "lo": -0.0145,
+     "hi": 0.3274,
+     "n_with": 37,
+     "n_without": 263,
+     "p_with": 0.8108,
+     "p_without": 0.6426,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": 0.114,
+    "lo": 0.0365,
+    "hi": 0.1997,
+    "n_with": 120,
+    "n_without": 889,
+    "p_with": 0.2417,
+    "p_without": 0.1159,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 809
+   }
+  },
+  "request/merged_14d": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.0024,
+    "lo": -0.0515,
+    "hi": 0.0414,
+    "n_with": 133,
+    "n_without": 904,
+    "p_with": 0.9248,
+    "p_without": 0.9303,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 829
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": 0.0109,
+    "lo": -0.0377,
+    "hi": 0.0518,
+    "n_with": 131,
+    "n_without": 846,
+    "p_with": 0.9389,
+    "p_without": 0.9314,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 774
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": -0.0003,
+     "lo": -0.099,
+     "hi": 0.08,
+     "n_with": 46,
+     "n_without": 254,
+     "p_with": 0.913,
+     "p_without": 0.9134,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": 0.0309,
+     "lo": -0.0465,
+     "hi": 0.0871,
+     "n_with": 31,
+     "n_without": 269,
+     "p_with": 0.9677,
+     "p_without": 0.9368,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": -0.0564,
+     "lo": -0.1723,
+     "hi": 0.0538,
+     "n_with": 22,
+     "n_without": 116,
+     "p_with": 0.9091,
+     "p_without": 0.9655,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": -0.013,
+     "lo": -0.1271,
+     "hi": 0.0756,
+     "n_with": 34,
+     "n_without": 266,
+     "p_with": 0.9118,
+     "p_without": 0.9248,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": null,
+    "copilot": {
+     "diff": -0.0115,
+     "lo": -0.0828,
+     "hi": 0.0545,
+     "n_with": 124,
+     "n_without": 176,
+     "p_with": 0.9032,
+     "p_without": 0.9148,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": 0.1204,
+     "lo": 0.0051,
+     "hi": 0.224,
+     "n_with": 37,
+     "n_without": 263,
+     "p_with": 0.9189,
+     "p_without": 0.7985,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": 0.008,
+    "lo": -0.0433,
+    "hi": 0.0502,
+    "n_with": 120,
+    "n_without": 889,
+    "p_with": 0.9417,
+    "p_without": 0.9336,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 809
+   }
+  },
+  "request/merged_without_human_review": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.1432,
+    "lo": -0.2294,
+    "hi": -0.0628,
+    "n_with": 133,
+    "n_without": 904,
+    "p_with": 0.7218,
+    "p_without": 0.865,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 829
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": -0.1388,
+    "lo": -0.2253,
+    "hi": -0.0534,
+    "n_with": 131,
+    "n_without": 846,
+    "p_with": 0.7328,
+    "p_without": 0.8712,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 774
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": -0.0502,
+     "lo": -0.1897,
+     "hi": 0.0817,
+     "n_with": 46,
+     "n_without": 254,
+     "p_with": 0.7609,
+     "p_without": 0.811,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": -0.2036,
+     "lo": -0.3729,
+     "hi": -0.0409,
+     "n_with": 31,
+     "n_without": 269,
+     "p_with": 0.6774,
+     "p_without": 0.881,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": -0.2688,
+     "lo": -0.4894,
+     "hi": 0.0021,
+     "n_with": 22,
+     "n_without": 116,
+     "p_with": 0.6364,
+     "p_without": 0.9052,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": -0.1188,
+     "lo": -0.2883,
+     "hi": 0.0353,
+     "n_with": 34,
+     "n_without": 266,
+     "p_with": 0.7647,
+     "p_without": 0.8835,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": null,
+    "copilot": {
+     "diff": -0.1897,
+     "lo": -0.323,
+     "hi": -0.0507,
+     "n_with": 124,
+     "n_without": 176,
+     "p_with": 0.3387,
+     "p_without": 0.5284,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": -0.4462,
+     "lo": -0.5881,
+     "hi": -0.2978,
+     "n_with": 37,
+     "n_without": 263,
+     "p_with": 0.1622,
+     "p_without": 0.6084,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": -0.0845,
+    "lo": -0.1715,
+    "hi": -0.0019,
+    "n_with": 120,
+    "n_without": 889,
+    "p_with": 0.7917,
+    "p_without": 0.8774,
+    "cells": [
+     "claude",
+     "claude_web",
+     "cursor",
+     "entire"
+    ],
+    "repos": 809
+   }
+  },
+  "tests/human_review": {
+   "pooled_stratum_adjusted": {
+    "diff": 0.0188,
+    "lo": -0.024,
+    "hi": 0.0586,
+    "n_with": 671,
+    "n_without": 379,
+    "p_with": 0.0969,
+    "p_without": 0.0792,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 835
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": 0.0281,
+    "lo": -0.014,
+    "hi": 0.0693,
+    "n_with": 664,
+    "n_without": 373,
+    "p_with": 0.0979,
+    "p_without": 0.0804,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 829
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": 0.063,
+     "lo": -0.0107,
+     "hi": 0.1338,
+     "n_with": 198,
+     "n_without": 102,
+     "p_with": 0.1414,
+     "p_without": 0.0784,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": -0.0119,
+     "lo": -0.0908,
+     "hi": 0.0616,
+     "n_with": 194,
+     "n_without": 106,
+     "p_with": 0.0825,
+     "p_without": 0.0943,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": 0.0731,
+     "lo": -0.0224,
+     "hi": 0.1905,
+     "n_with": 64,
+     "n_without": 74,
+     "p_with": 0.1406,
+     "p_without": 0.0676,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": -0.0195,
+     "lo": -0.0854,
+     "hi": 0.041,
+     "n_with": 209,
+     "n_without": 91,
+     "p_with": 0.0574,
+     "p_without": 0.0769,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_with": 7,
+     "n_without": 6,
+     "p_with": 0.0,
+     "p_without": 0.0,
+     "cells": [
+      "0"
+     ],
+     "repos": 6
+    },
+    "copilot": {
+     "diff": 0.0879,
+     "lo": -0.0331,
+     "hi": 0.2127,
+     "n_with": 119,
+     "n_without": 181,
+     "p_with": 0.563,
+     "p_without": 0.4751,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": 0.0272,
+     "lo": -0.1146,
+     "hi": 0.1578,
+     "n_with": 186,
+     "n_without": 114,
+     "p_with": 0.2903,
+     "p_without": 0.2632,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": 0.0123,
+    "lo": -0.0243,
+    "hi": 0.0458,
+    "n_with": 650,
+    "n_without": 372,
+    "p_with": 0.0754,
+    "p_without": 0.0645,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 815
+   }
+  },
+  "tests/human_touch": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.0012,
+    "lo": -0.054,
+    "hi": 0.0492,
+    "n_with": 671,
+    "n_without": 379,
+    "p_with": 0.155,
+    "p_without": 0.1609,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 835
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": 0.0009,
+    "lo": -0.0571,
+    "hi": 0.0579,
+    "n_with": 664,
+    "n_without": 373,
+    "p_with": 0.1536,
+    "p_without": 0.1555,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 829
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": 0.0359,
+     "lo": -0.0558,
+     "hi": 0.1285,
+     "n_with": 198,
+     "n_without": 102,
+     "p_with": 0.2222,
+     "p_without": 0.1863,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": -0.0041,
+     "lo": -0.0858,
+     "hi": 0.0783,
+     "n_with": 194,
+     "n_without": 106,
+     "p_with": 0.1186,
+     "p_without": 0.1226,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": 0.0118,
+     "lo": -0.1588,
+     "hi": 0.1849,
+     "n_with": 64,
+     "n_without": 74,
+     "p_with": 0.1875,
+     "p_without": 0.1757,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": -0.0328,
+     "lo": -0.1398,
+     "hi": 0.0604,
+     "n_with": 209,
+     "n_without": 91,
+     "p_with": 0.11,
+     "p_without": 0.1429,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": {
+     "diff": -0.2143,
+     "lo": -1.0,
+     "hi": 0.4,
+     "n_with": 7,
+     "n_without": 6,
+     "p_with": 0.2857,
+     "p_without": 0.5,
+     "cells": [
+      "0"
+     ],
+     "repos": 6
+    },
+    "copilot": {
+     "diff": 0.0384,
+     "lo": -0.0028,
+     "hi": 0.0831,
+     "n_with": 119,
+     "n_without": 181,
+     "p_with": 0.9832,
+     "p_without": 0.9448,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": 0.0795,
+     "lo": -0.0574,
+     "hi": 0.2185,
+     "n_with": 186,
+     "n_without": 114,
+     "p_with": 0.6935,
+     "p_without": 0.614,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": -0.0122,
+    "lo": -0.0588,
+    "hi": 0.0343,
+    "n_with": 650,
+    "n_without": 372,
+    "p_with": 0.1277,
+    "p_without": 0.1452,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 815
+   }
+  },
+  "tests/merged_14d": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.0098,
+    "lo": -0.0444,
+    "hi": 0.0224,
+    "n_with": 671,
+    "n_without": 379,
+    "p_with": 0.921,
+    "p_without": 0.9314,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 835
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": -0.0191,
+    "lo": -0.0522,
+    "hi": 0.0125,
+    "n_with": 664,
+    "n_without": 373,
+    "p_with": 0.9232,
+    "p_without": 0.941,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 829
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": -0.0125,
+     "lo": -0.0778,
+     "hi": 0.0559,
+     "n_with": 198,
+     "n_without": 102,
+     "p_with": 0.9091,
+     "p_without": 0.9216,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": 0.0093,
+     "lo": -0.0434,
+     "hi": 0.0695,
+     "n_with": 194,
+     "n_without": 106,
+     "p_with": 0.9433,
+     "p_without": 0.934,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": -0.0355,
+     "lo": -0.1034,
+     "hi": 0.032,
+     "n_with": 64,
+     "n_without": 74,
+     "p_with": 0.9375,
+     "p_without": 0.973,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": -0.0312,
+     "lo": -0.0935,
+     "hi": 0.039,
+     "n_with": 209,
+     "n_without": 91,
+     "p_with": 0.9139,
+     "p_without": 0.9451,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": {
+     "diff": 0.381,
+     "lo": -0.1,
+     "hi": 1.0,
+     "n_with": 7,
+     "n_without": 6,
+     "p_with": 0.7143,
+     "p_without": 0.3333,
+     "cells": [
+      "0"
+     ],
+     "repos": 6
+    },
+    "copilot": {
+     "diff": 0.0238,
+     "lo": -0.042,
+     "hi": 0.0873,
+     "n_with": 119,
+     "n_without": 181,
+     "p_with": 0.9244,
+     "p_without": 0.9006,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": 0.0385,
+     "lo": -0.0791,
+     "hi": 0.1604,
+     "n_with": 186,
+     "n_without": 114,
+     "p_with": 0.828,
+     "p_without": 0.7895,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": -0.0075,
+    "lo": -0.0424,
+    "hi": 0.0259,
+    "n_with": 650,
+    "n_without": 372,
+    "p_with": 0.9262,
+    "p_without": 0.9355,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 815
+   }
+  },
+  "tests/merged_without_human_review": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.0232,
+    "lo": -0.0722,
+    "hi": 0.0248,
+    "n_with": 671,
+    "n_without": 379,
+    "p_with": 0.8346,
+    "p_without": 0.8575,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 835
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": -0.0425,
+    "lo": -0.0929,
+    "hi": 0.0097,
+    "n_with": 664,
+    "n_without": 373,
+    "p_with": 0.8358,
+    "p_without": 0.866,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')",
+     "('claude_web', 'L')",
+     "('claude_web', 'M')",
+     "('claude_web', 'S')",
+     "('cursor', 'L')",
+     "('cursor', 'M')",
+     "('cursor', 'S')",
+     "('entire', 'L')",
+     "('entire', 'M')",
+     "('entire', 'S')"
+    ],
+    "repos": 829
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": -0.0603,
+     "lo": -0.1509,
+     "hi": 0.0314,
+     "n_with": 198,
+     "n_without": 102,
+     "p_with": 0.7828,
+     "p_without": 0.8431,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": {
+     "diff": 0.0169,
+     "lo": -0.0692,
+     "hi": 0.1091,
+     "n_with": 194,
+     "n_without": 106,
+     "p_with": 0.866,
+     "p_without": 0.8491,
+     "cells": [
+      "0"
+     ],
+     "repos": 277
+    },
+    "entire": {
+     "diff": -0.122,
+     "lo": -0.2541,
+     "hi": -0.0127,
+     "n_with": 64,
+     "n_without": 74,
+     "p_with": 0.7969,
+     "p_without": 0.9189,
+     "cells": [
+      "0"
+     ],
+     "repos": 39
+    },
+    "cursor": {
+     "diff": 0.0027,
+     "lo": -0.0818,
+     "hi": 0.0859,
+     "n_with": 209,
+     "n_without": 91,
+     "p_with": 0.8708,
+     "p_without": 0.8681,
+     "cells": [
+      "0"
+     ],
+     "repos": 233
+    },
+    "codex": {
+     "diff": 0.381,
+     "lo": -0.1636,
+     "hi": 1.0,
+     "n_with": 7,
+     "n_without": 6,
+     "p_with": 0.7143,
+     "p_without": 0.3333,
+     "cells": [
+      "0"
+     ],
+     "repos": 6
+    },
+    "copilot": {
+     "diff": -0.0494,
+     "lo": -0.1727,
+     "hi": 0.0754,
+     "n_with": 119,
+     "n_without": 181,
+     "p_with": 0.4202,
+     "p_without": 0.4696,
+     "cells": [
+      "0"
+     ],
+     "repos": 235
+    },
+    "devin": {
+     "diff": 0.0294,
+     "lo": -0.1491,
+     "hi": 0.1927,
+     "n_with": 186,
+     "n_without": 114,
+     "p_with": 0.5645,
+     "p_without": 0.5351,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   },
+   "pooled_body_pre_feedback": {
+    "diff": -0.0168,
+    "lo": -0.0613,
+    "hi": 0.0293,
+    "n_with": 650,
+    "n_without": 372,
+    "p_with": 0.8569,
+    "p_without": 0.8737,
+    "cells": [
+     "claude",
+     "claude_web",
+     "codex",
+     "cursor",
+     "entire"
+    ],
+    "repos": 815
+   }
+  },
+  "body_link/human_review": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.0312,
+    "lo": -0.1143,
+    "hi": 0.0641,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.0943,
+    "p_without": 0.1255,
+    "cells": [
+     "claude"
+    ],
+    "repos": 295
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": -0.0359,
+    "lo": -0.1198,
+    "hi": 0.0617,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.0943,
+    "p_without": 0.1255,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')"
+    ],
+    "repos": 295
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": -0.0312,
+     "lo": -0.1153,
+     "hi": 0.064,
+     "n_with": 53,
+     "n_without": 247,
+     "p_with": 0.0943,
+     "p_without": 0.1255,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": null,
+    "entire": null,
+    "cursor": null,
+    "codex": null,
+    "copilot": null,
+    "devin": {
+     "diff": -0.0108,
+     "lo": -0.2348,
+     "hi": 0.1746,
+     "n_with": 262,
+     "n_without": 38,
+     "p_with": 0.2786,
+     "p_without": 0.2895,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   }
+  },
+  "body_link/human_touch": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.0717,
+    "lo": -0.1766,
+    "hi": 0.0412,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.1509,
+    "p_without": 0.2227,
+    "cells": [
+     "claude"
+    ],
+    "repos": 295
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": -0.0894,
+    "lo": -0.1881,
+    "hi": 0.0215,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.1509,
+    "p_without": 0.2227,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')"
+    ],
+    "repos": 295
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": -0.0717,
+     "lo": -0.1805,
+     "hi": 0.0442,
+     "n_with": 53,
+     "n_without": 247,
+     "p_with": 0.1509,
+     "p_without": 0.2227,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": null,
+    "entire": null,
+    "cursor": null,
+    "codex": null,
+    "copilot": null,
+    "devin": {
+     "diff": -0.1444,
+     "lo": -0.2933,
+     "hi": 0.0466,
+     "n_with": 262,
+     "n_without": 38,
+     "p_with": 0.645,
+     "p_without": 0.7895,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   }
+  },
+  "body_link/merged_14d": {
+   "pooled_stratum_adjusted": {
+    "diff": -0.0093,
+    "lo": -0.1047,
+    "hi": 0.0728,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.9057,
+    "p_without": 0.915,
+    "cells": [
+     "claude"
+    ],
+    "repos": 295
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": -0.0132,
+    "lo": -0.1152,
+    "hi": 0.069,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.9057,
+    "p_without": 0.915,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')"
+    ],
+    "repos": 295
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": -0.0093,
+     "lo": -0.099,
+     "hi": 0.07,
+     "n_with": 53,
+     "n_without": 247,
+     "p_with": 0.9057,
+     "p_without": 0.915,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": null,
+    "entire": null,
+    "cursor": null,
+    "codex": null,
+    "copilot": null,
+    "devin": {
+     "diff": 0.0273,
+     "lo": -0.0937,
+     "hi": 0.1822,
+     "n_with": 262,
+     "n_without": 38,
+     "p_with": 0.8168,
+     "p_without": 0.7895,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   }
+  },
+  "body_link/merged_without_human_review": {
+   "pooled_stratum_adjusted": {
+    "diff": 0.0097,
+    "lo": -0.1101,
+    "hi": 0.1224,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.8113,
+    "p_without": 0.8016,
+    "cells": [
+     "claude"
+    ],
+    "repos": 295
+   },
+   "pooled_stratum_size_adjusted": {
+    "diff": 0.0102,
+    "lo": -0.1214,
+    "hi": 0.1293,
+    "n_with": 53,
+    "n_without": 247,
+    "p_with": 0.8113,
+    "p_without": 0.8016,
+    "cells": [
+     "('claude', 'L')",
+     "('claude', 'M')",
+     "('claude', 'S')"
+    ],
+    "repos": 295
+   },
+   "per_stratum": {
+    "claude": {
+     "diff": 0.0097,
+     "lo": -0.1143,
+     "hi": 0.1198,
+     "n_with": 53,
+     "n_without": 247,
+     "p_with": 0.8113,
+     "p_without": 0.8016,
+     "cells": [
+      "0"
+     ],
+     "repos": 295
+    },
+    "claude_web": null,
+    "entire": null,
+    "cursor": null,
+    "codex": null,
+    "copilot": null,
+    "devin": {
+     "diff": -0.0293,
+     "lo": -0.2519,
+     "hi": 0.2539,
+     "n_with": 262,
+     "n_without": 38,
+     "p_with": 0.5496,
+     "p_without": 0.5789,
+     "cells": [
+      "0"
+     ],
+     "repos": 155
+    }
+   }
+  }
+ },
+ "rq4": {
+  "merged_14d_by_response_stratum_adjusted": {
+   "diff": 0.2314,
+   "lo": 0.0098,
+   "hi": 0.4694,
+   "n_with": 21,
+   "n_without": 22,
+   "p_with": 0.9048,
+   "p_without": 0.6818,
+   "cells": [
+    "claude",
+    "claude_web"
+   ],
+   "repos": 42
+  },
+  "merged_14d_by_response_stratum_size_adjusted": {
+   "diff": 0.4889,
+   "lo": -0.0909,
+   "hi": 1.0,
+   "n_with": 9,
+   "n_without": 5,
+   "p_with": 0.8889,
+   "p_without": 0.4,
+   "cells": [
+    "('claude', 'L')"
+   ],
+   "repos": 14
+  },
+  "per_stratum": {
+   "claude": {
+    "diff": 0.3712,
+    "lo": 0.0079,
+    "hi": 0.6923,
+    "n_with": 12,
+    "n_without": 11,
+    "p_with": 0.9167,
+    "p_without": 0.5455,
+    "cells": [
+     "0"
+    ],
+    "repos": 23
+   },
+   "claude_web": {
+    "diff": 0.0707,
+    "lo": -0.25,
+    "hi": 0.4,
+    "n_with": 9,
+    "n_without": 11,
+    "p_with": 0.8889,
+    "p_without": 0.8182,
+    "cells": [
+     "0"
+    ],
+    "repos": 19
+   },
+   "entire": null,
+   "cursor": null,
+   "codex": null,
+   "copilot": {
+    "diff": 0.1064,
+    "lo": -0.0429,
+    "hi": 0.2737,
+    "n_with": 48,
+    "n_without": 38,
+    "p_with": 0.8958,
+    "p_without": 0.7895,
+    "cells": [
+     "0"
+    ],
+    "repos": 71
+   },
+   "devin": {
+    "diff": -0.0267,
+    "lo": -0.2151,
+    "hi": 0.1858,
+    "n_with": 25,
+    "n_without": 15,
+    "p_with": 0.84,
+    "p_without": 0.8667,
+    "cells": [
+     "0"
+    ],
+    "repos": 18
+   }
+  }
+ },
+ "rq5": {
+  "all": {
+   "linked": {
+    "n": 406,
+    "repos": 337,
+    "request": {
+     "k": 43,
+     "n": 406,
+     "p": 0.1059,
+     "lo": 0.0796,
+     "hi": 0.1396
+    },
+    "linked_issue": {
+     "k": 28,
+     "n": 406,
+     "p": 0.069,
+     "lo": 0.0481,
+     "hi": 0.0979
+    },
+    "closing_keyword": {
+     "k": 34,
+     "n": 406,
+     "p": 0.0837,
+     "lo": 0.0605,
+     "hi": 0.1147
+    },
+    "tracker_link": {
+     "k": 8,
+     "n": 406,
+     "p": 0.0197,
+     "lo": 0.01,
+     "hi": 0.0384
+    },
+    "quoted_task": {
+     "k": 0,
+     "n": 406,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0094
+    },
+    "tests": {
+     "k": 255,
+     "n": 406,
+     "p": 0.6281,
+     "lo": 0.5801,
+     "hi": 0.6737
+    },
+    "test_named": {
+     "k": 169,
+     "n": 406,
+     "p": 0.4163,
+     "lo": 0.3693,
+     "hi": 0.4648
+    },
+    "test_named_strict": {
+     "k": 165,
+     "n": 406,
+     "p": 0.4064,
+     "lo": 0.3597,
+     "hi": 0.4548
+    },
+    "test_file_diff": {
+     "k": 225,
+     "n": 406,
+     "p": 0.5542,
+     "lo": 0.5056,
+     "hi": 0.6018
+    },
+    "test_section": {
+     "k": 108,
+     "n": 406,
+     "p": 0.266,
+     "lo": 0.2254,
+     "hi": 0.311
+    },
+    "body_link": {
+     "k": 406,
+     "n": 406,
+     "p": 1.0,
+     "lo": 0.9906,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 406,
+     "n": 406,
+     "p": 1.0,
+     "lo": 0.9906,
+     "hi": 1.0
+    },
+    "human_feedback": {
+     "k": 24,
+     "n": 406,
+     "p": 0.0591,
+     "lo": 0.04,
+     "hi": 0.0864
+    },
+    "automated_feedback": {
+     "k": 191,
+     "n": 406,
+     "p": 0.4704,
+     "lo": 0.4224,
+     "hi": 0.519
+    },
+    "author_response": {
+     "k": 12,
+     "n": 24,
+     "p": 0.5,
+     "lo": 0.3143,
+     "hi": 0.6857
+    },
+    "author_thread_reply": {
+     "k": 6,
+     "n": 7,
+     "p": 0.8571,
+     "lo": 0.4869,
+     "hi": 0.9743
+    },
+    "author_response_or_commit": {
+     "k": 14,
+     "n": 24,
+     "p": 0.5833,
+     "lo": 0.3883,
+     "hi": 0.7553
+    },
+    "author_response_automated": {
+     "k": 66,
+     "n": 191,
+     "p": 0.3455,
+     "lo": 0.2818,
+     "hi": 0.4154
+    },
+    "body_pre_feedback": {
+     "k": 395,
+     "n": 406,
+     "p": 0.9729,
+     "lo": 0.9521,
+     "hi": 0.9848
+    },
+    "files_truncated": {
+     "k": 13,
+     "n": 406,
+     "p": 0.032,
+     "lo": 0.0188,
+     "hi": 0.054
+    },
+    "human_review": {
+     "k": 33,
+     "n": 406,
+     "p": 0.0813,
+     "lo": 0.0585,
+     "hi": 0.112
+    },
+    "ai_review": {
+     "k": 70,
+     "n": 406,
+     "p": 0.1724,
+     "lo": 0.1388,
+     "hi": 0.2122
+    },
+    "merged_14d": {
+     "k": 381,
+     "n": 406,
+     "p": 0.9384,
+     "lo": 0.9107,
+     "hi": 0.9579
+    },
+    "merged_without_human_review": {
+     "k": 350,
+     "n": 406,
+     "p": 0.8621,
+     "lo": 0.8251,
+     "hi": 0.8922
+    },
+    "human_touch": {
+     "k": 48,
+     "n": 406,
+     "p": 0.1182,
+     "lo": 0.0903,
+     "hi": 0.1533
+    },
+    "proxy_count": {
+     "1": 140,
+     "2": 234,
+     "3": 32
+    },
+    "size_band": {
+     "L": 148,
+     "M": 168,
+     "S": 90
+    },
+    "tool_mix": {
+     "claude": 406
+    },
+    "review_class": {
+     "ai_only": 60,
+     "none": 313,
+     "human": 33
+    }
+   },
+   "unlinked": {
+    "n": 247,
+    "repos": 244,
+    "request": {
+     "k": 41,
+     "n": 247,
+     "p": 0.166,
+     "lo": 0.1248,
+     "hi": 0.2174
+    },
+    "linked_issue": {
+     "k": 28,
+     "n": 247,
+     "p": 0.1134,
+     "lo": 0.0796,
+     "hi": 0.159
+    },
+    "closing_keyword": {
+     "k": 32,
+     "n": 247,
+     "p": 0.1296,
+     "lo": 0.0933,
+     "hi": 0.1772
+    },
+    "tracker_link": {
+     "k": 9,
+     "n": 247,
+     "p": 0.0364,
+     "lo": 0.0193,
+     "hi": 0.0678
+    },
+    "quoted_task": {
+     "k": 3,
+     "n": 247,
+     "p": 0.0121,
+     "lo": 0.0041,
+     "hi": 0.0351
+    },
+    "tests": {
+     "k": 167,
+     "n": 247,
+     "p": 0.6761,
+     "lo": 0.6154,
+     "hi": 0.7314
+    },
+    "test_named": {
+     "k": 126,
+     "n": 247,
+     "p": 0.5101,
+     "lo": 0.4481,
+     "hi": 0.5718
+    },
+    "test_named_strict": {
+     "k": 117,
+     "n": 247,
+     "p": 0.4737,
+     "lo": 0.4123,
+     "hi": 0.5359
+    },
+    "test_file_diff": {
+     "k": 150,
+     "n": 247,
+     "p": 0.6073,
+     "lo": 0.5452,
+     "hi": 0.6661
+    },
+    "test_section": {
+     "k": 87,
+     "n": 247,
+     "p": 0.3522,
+     "lo": 0.2953,
+     "hi": 0.4136
+    },
+    "body_link": {
+     "k": 0,
+     "n": 247,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0153
+    },
+    "any_link": {
+     "k": 1,
+     "n": 247,
+     "p": 0.004,
+     "lo": 0.0007,
+     "hi": 0.0226
+    },
+    "human_feedback": {
+     "k": 19,
+     "n": 247,
+     "p": 0.0769,
+     "lo": 0.0498,
+     "hi": 0.117
+    },
+    "automated_feedback": {
+     "k": 82,
+     "n": 247,
+     "p": 0.332,
+     "lo": 0.2762,
+     "hi": 0.3929
+    },
+    "author_response": {
+     "k": 9,
+     "n": 19,
+     "p": 0.4737,
+     "lo": 0.2733,
+     "hi": 0.6829
+    },
+    "author_thread_reply": {
+     "k": 5,
+     "n": 8,
+     "p": 0.625,
+     "lo": 0.3057,
+     "hi": 0.8632
+    },
+    "author_response_or_commit": {
+     "k": 12,
+     "n": 19,
+     "p": 0.6316,
+     "lo": 0.4104,
+     "hi": 0.8085
+    },
+    "author_response_automated": {
+     "k": 25,
+     "n": 82,
+     "p": 0.3049,
+     "lo": 0.2158,
+     "hi": 0.4114
+    },
+    "body_pre_feedback": {
+     "k": 240,
+     "n": 247,
+     "p": 0.9717,
+     "lo": 0.9427,
+     "hi": 0.9862
+    },
+    "files_truncated": {
+     "k": 8,
+     "n": 247,
+     "p": 0.0324,
+     "lo": 0.0165,
+     "hi": 0.0626
+    },
+    "human_review": {
+     "k": 31,
+     "n": 247,
+     "p": 0.1255,
+     "lo": 0.0898,
+     "hi": 0.1726
+    },
+    "ai_review": {
+     "k": 36,
+     "n": 247,
+     "p": 0.1457,
+     "lo": 0.1072,
+     "hi": 0.1952
+    },
+    "merged_14d": {
+     "k": 226,
+     "n": 247,
+     "p": 0.915,
+     "lo": 0.8735,
+     "hi": 0.9437
+    },
+    "merged_without_human_review": {
+     "k": 198,
+     "n": 247,
+     "p": 0.8016,
+     "lo": 0.7474,
+     "hi": 0.8466
+    },
+    "human_touch": {
+     "k": 55,
+     "n": 247,
+     "p": 0.2227,
+     "lo": 0.1753,
+     "hi": 0.2786
+    },
+    "proxy_count": {
+     "0": 71,
+     "1": 144,
+     "2": 32
+    },
+    "size_band": {
+     "L": 91,
+     "M": 105,
+     "S": 51
+    },
+    "tool_mix": {
+     "claude": 247
+    },
+    "review_class": {
+     "none": 190,
+     "human": 31,
+     "ai_only": 26
+    }
+   },
+   "diff": {
+    "human_review": {
+     "diff": -0.0442,
+     "lo": -0.0994,
+     "hi": 0.0096,
+     "n_with": 406,
+     "n_without": 247,
+     "p_with": 0.0813,
+     "p_without": 0.1255,
+     "cells": [
+      "0"
+     ],
+     "repos": 579
+    },
+    "merged_14d": {
+     "diff": 0.0234,
+     "lo": -0.017,
+     "hi": 0.0684,
+     "n_with": 406,
+     "n_without": 247,
+     "p_with": 0.9384,
+     "p_without": 0.915,
+     "cells": [
+      "0"
+     ],
+     "repos": 579
+    },
+    "human_touch": {
+     "diff": -0.1044,
+     "lo": -0.1707,
+     "hi": -0.039,
+     "n_with": 406,
+     "n_without": 247,
+     "p_with": 0.1182,
+     "p_without": 0.2227,
+     "cells": [
+      "0"
+     ],
+     "repos": 579
+    }
+   }
+  },
+  "mixed_repos": {
+   "linked": {
+    "n": 2,
+    "repos": 2,
+    "request": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "linked_issue": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "closing_keyword": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "tracker_link": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "quoted_task": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "tests": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "test_named": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "test_named_strict": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "test_file_diff": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "test_section": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "body_link": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "human_feedback": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "automated_feedback": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "author_response": null,
+    "author_thread_reply": null,
+    "author_response_or_commit": null,
+    "author_response_automated": {
+     "k": 1,
+     "n": 1,
+     "p": 1.0,
+     "lo": 0.2065,
+     "hi": 1.0
+    },
+    "body_pre_feedback": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "files_truncated": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "human_review": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "ai_review": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "merged_14d": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "merged_without_human_review": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "human_touch": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "proxy_count": {
+     "1": 1,
+     "2": 1
+    },
+    "size_band": {
+     "L": 1,
+     "M": 1
+    },
+    "tool_mix": {
+     "claude": 2
+    },
+    "review_class": {
+     "none": 1,
+     "ai_only": 1
+    }
+   },
+   "unlinked": {
+    "n": 2,
+    "repos": 2,
+    "request": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "linked_issue": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "closing_keyword": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "tracker_link": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "quoted_task": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "tests": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "test_named": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "test_named_strict": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "test_file_diff": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "test_section": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "body_link": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "any_link": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "human_feedback": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "automated_feedback": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "author_response": null,
+    "author_thread_reply": null,
+    "author_response_or_commit": null,
+    "author_response_automated": {
+     "k": 0,
+     "n": 1,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.7935
+    },
+    "body_pre_feedback": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "files_truncated": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "human_review": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "ai_review": {
+     "k": 1,
+     "n": 2,
+     "p": 0.5,
+     "lo": 0.0945,
+     "hi": 0.9055
+    },
+    "merged_14d": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "merged_without_human_review": {
+     "k": 2,
+     "n": 2,
+     "p": 1.0,
+     "lo": 0.3424,
+     "hi": 1.0
+    },
+    "human_touch": {
+     "k": 0,
+     "n": 2,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.6576
+    },
+    "proxy_count": {
+     "0": 1,
+     "1": 1
+    },
+    "size_band": {
+     "L": 1,
+     "M": 1
+    },
+    "tool_mix": {
+     "claude": 2
+    },
+    "review_class": {
+     "ai_only": 1,
+     "none": 1
+    }
+   },
+   "diff": {
+    "human_review": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_with": 2,
+     "n_without": 2,
+     "p_with": 0.0,
+     "p_without": 0.0,
+     "cells": [
+      "0"
+     ],
+     "repos": 2
+    },
+    "merged_14d": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_with": 2,
+     "n_without": 2,
+     "p_with": 1.0,
+     "p_without": 1.0,
+     "cells": [
+      "0"
+     ],
+     "repos": 2
+    },
+    "human_touch": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "n_with": 2,
+     "n_without": 2,
+     "p_with": 0.0,
+     "p_without": 0.0,
+     "cells": [
+      "0"
+     ],
+     "repos": 2
+    }
+   }
+  }
+ },
+ "audit": {
+  "request": {
+   "positives_checked": 20,
+   "false_positives": 0,
+   "negatives_checked": 20,
+   "false_negatives": 2
+  },
+  "test_named": {
+   "positives_checked": 20,
+   "false_positives": 4,
+   "negatives_checked": 20,
+   "false_negatives": 4
+  },
+  "test_file_diff": {
+   "positives_checked": 20,
+   "false_positives": 0,
+   "negatives_checked": 20,
+   "false_negatives": 0
+  },
+  "author_response": {
+   "positives_checked": 20,
+   "false_positives": 2,
+   "negatives_checked": 20,
+   "false_negatives": 0
+  },
+  "notes": [
+   "request: 2 of 20 negatives missed a request: a Fibery task link (tracker not in the list) and a bare parent reference in another language (bare #N is excluded by design).",
+   "test_named: 4 of 20 positives name test paths without reporting a test (a .gitattributes rule, Lean guard files, a packing glob, a table row showing 0 tests). 4 of 20 negatives describe tests in prose without a command or file name (such as a count of unit tests that passed).",
+   "test_file_diff: all 40 agree with the path rule. Inline tests that live in source files (for example Rust #[cfg(test)]) are invisible to it.",
+   "author_response: labeled from comment text fetched for the audit. 2 of 20 positives answered a bot, not a person: the first 'human' feedback was a CI bot posting as a User account, or a '@greptileai' command. All 20 negatives had no author post after feedback, but in 4 of them the qualifying 'human feedback' was a bot posting as a User account (CLA, CI approval notifier, auto-review), and 3 more were one-word acknowledgements that need no reply."
+  ]
+ }
+}

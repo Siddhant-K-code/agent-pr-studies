@@ -1,0 +1,2474 @@
+{
+ "generated_at": "2026-10-04T13:26:12+00:00",
+ "protocol": "PROTOCOL.md",
+ "strata": {
+  "claude": {
+   "query": "\"Generated with Claude Code\"",
+   "candidates": 15119,
+   "visited": 1182,
+   "eligible": 1136,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1136,
+    "draft": 15,
+    "archived": 7,
+    "fork": 24
+   },
+   "primary": {
+    "n": 300,
+    "repos": 292,
+    "body_link": {
+     "k": 113,
+     "n": 300,
+     "p": 0.3767,
+     "lo": 0.3237,
+     "hi": 0.4327
+    },
+    "any_link": {
+     "k": 120,
+     "n": 300,
+     "p": 0.4,
+     "lo": 0.3462,
+     "hi": 0.4564
+    },
+    "human_review": {
+     "k": 36,
+     "n": 300,
+     "p": 0.12,
+     "lo": 0.088,
+     "hi": 0.1617
+    },
+    "ai_review": {
+     "k": 45,
+     "n": 300,
+     "p": 0.15,
+     "lo": 0.114,
+     "hi": 0.1948
+    },
+    "merged_14d": {
+     "k": 275,
+     "n": 300,
+     "p": 0.9167,
+     "lo": 0.8799,
+     "hi": 0.9429
+    },
+    "merged_without_human_review": {
+     "k": 243,
+     "n": 300,
+     "p": 0.81,
+     "lo": 0.7618,
+     "hi": 0.8504
+    },
+    "human_touch": {
+     "k": 59,
+     "n": 300,
+     "p": 0.1967,
+     "lo": 0.1556,
+     "hi": 0.2454
+    },
+    "review_class": {
+     "human": 36,
+     "none": 230,
+     "ai_only": 34
+    },
+    "timing": {
+     "within_24h": {
+      "k": 29,
+      "n": 300,
+      "p": 0.0967,
+      "lo": 0.0682,
+      "hi": 0.1354
+     },
+     "within_72h": {
+      "k": 31,
+      "n": 300,
+      "p": 0.1033,
+      "lo": 0.0738,
+      "hi": 0.1429
+     },
+     "within_14d": {
+      "k": 36,
+      "n": 300,
+      "p": 0.12,
+      "lo": 0.088,
+      "hi": 0.1617
+     },
+     "median_hours_among_reviewed": 3.0
+    },
+    "tool_mix": {
+     "claude": 300
+    }
+   },
+   "all_eligible": {
+    "n": 1136,
+    "repos": 1110,
+    "body_link": {
+     "k": 546,
+     "n": 1136,
+     "p": 0.4806,
+     "lo": 0.4517,
+     "hi": 0.5097
+    },
+    "any_link": {
+     "k": 570,
+     "n": 1136,
+     "p": 0.5018,
+     "lo": 0.4727,
+     "hi": 0.5308
+    },
+    "human_review": {
+     "k": 39,
+     "n": 1136,
+     "p": 0.0343,
+     "lo": 0.0252,
+     "hi": 0.0466
+    },
+    "ai_review": {
+     "k": 114,
+     "n": 1136,
+     "p": 0.1004,
+     "lo": 0.0842,
+     "hi": 0.1192
+    },
+    "merged_14d": {
+     "k": 1075,
+     "n": 1136,
+     "p": 0.9463,
+     "lo": 0.9316,
+     "hi": 0.958
+    },
+    "merged_without_human_review": {
+     "k": 1040,
+     "n": 1136,
+     "p": 0.9155,
+     "lo": 0.8979,
+     "hi": 0.9303
+    },
+    "human_touch": {
+     "k": 70,
+     "n": 1136,
+     "p": 0.0616,
+     "lo": 0.0491,
+     "hi": 0.0771
+    },
+    "review_class": {
+     "human": 39,
+     "none": 994,
+     "ai_only": 103
+    },
+    "timing": {
+     "within_24h": {
+      "k": 31,
+      "n": 1136,
+      "p": 0.0273,
+      "lo": 0.0193,
+      "hi": 0.0385
+     },
+     "within_72h": {
+      "k": 34,
+      "n": 1136,
+      "p": 0.0299,
+      "lo": 0.0215,
+      "hi": 0.0415
+     },
+     "within_14d": {
+      "k": 39,
+      "n": 1136,
+      "p": 0.0343,
+      "lo": 0.0252,
+      "hi": 0.0466
+     },
+     "median_hours_among_reviewed": 2.9
+    },
+    "tool_mix": {
+     "claude": 1134,
+     "codex": 1,
+     "cursor": 1
+    }
+   }
+  },
+  "claude_web": {
+   "query": "\"claude.ai/code/session\"",
+   "candidates": 15156,
+   "visited": 1329,
+   "eligible": 1272,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1272,
+    "fork": 31,
+    "draft": 24,
+    "archived": 2
+   },
+   "primary": {
+    "n": 300,
+    "repos": 285,
+    "body_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 23,
+     "n": 300,
+     "p": 0.0767,
+     "lo": 0.0516,
+     "hi": 0.1124
+    },
+    "ai_review": {
+     "k": 35,
+     "n": 300,
+     "p": 0.1167,
+     "lo": 0.0851,
+     "hi": 0.1579
+    },
+    "merged_14d": {
+     "k": 281,
+     "n": 300,
+     "p": 0.9367,
+     "lo": 0.9032,
+     "hi": 0.9591
+    },
+    "merged_without_human_review": {
+     "k": 260,
+     "n": 300,
+     "p": 0.8667,
+     "lo": 0.8235,
+     "hi": 0.9005
+    },
+    "human_touch": {
+     "k": 37,
+     "n": 300,
+     "p": 0.1233,
+     "lo": 0.0908,
+     "hi": 0.1654
+    },
+    "review_class": {
+     "none": 250,
+     "ai_only": 27,
+     "human": 23
+    },
+    "timing": {
+     "within_24h": {
+      "k": 13,
+      "n": 300,
+      "p": 0.0433,
+      "lo": 0.0255,
+      "hi": 0.0727
+     },
+     "within_72h": {
+      "k": 21,
+      "n": 300,
+      "p": 0.07,
+      "lo": 0.0462,
+      "hi": 0.1046
+     },
+     "within_14d": {
+      "k": 23,
+      "n": 300,
+      "p": 0.0767,
+      "lo": 0.0516,
+      "hi": 0.1124
+     },
+     "median_hours_among_reviewed": 21.4
+    },
+    "tool_mix": {
+     "claude": 299,
+     "cursor": 1
+    }
+   },
+   "all_eligible": {
+    "n": 1272,
+    "repos": 1216,
+    "body_link": {
+     "k": 1272,
+     "n": 1272,
+     "p": 1.0,
+     "lo": 0.997,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 1272,
+     "n": 1272,
+     "p": 1.0,
+     "lo": 0.997,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 25,
+     "n": 1272,
+     "p": 0.0197,
+     "lo": 0.0133,
+     "hi": 0.0289
+    },
+    "ai_review": {
+     "k": 135,
+     "n": 1272,
+     "p": 0.1061,
+     "lo": 0.0904,
+     "hi": 0.1243
+    },
+    "merged_14d": {
+     "k": 1219,
+     "n": 1272,
+     "p": 0.9583,
+     "lo": 0.9459,
+     "hi": 0.968
+    },
+    "merged_without_human_review": {
+     "k": 1196,
+     "n": 1272,
+     "p": 0.9403,
+     "lo": 0.9259,
+     "hi": 0.952
+    },
+    "human_touch": {
+     "k": 45,
+     "n": 1272,
+     "p": 0.0354,
+     "lo": 0.0265,
+     "hi": 0.047
+    },
+    "review_class": {
+     "none": 1120,
+     "ai_only": 127,
+     "human": 25
+    },
+    "timing": {
+     "within_24h": {
+      "k": 15,
+      "n": 1272,
+      "p": 0.0118,
+      "lo": 0.0072,
+      "hi": 0.0194
+     },
+     "within_72h": {
+      "k": 23,
+      "n": 1272,
+      "p": 0.0181,
+      "lo": 0.0121,
+      "hi": 0.027
+     },
+     "within_14d": {
+      "k": 25,
+      "n": 1272,
+      "p": 0.0197,
+      "lo": 0.0133,
+      "hi": 0.0289
+     },
+     "median_hours_among_reviewed": 3.8
+    },
+    "tool_mix": {
+     "claude": 1271,
+     "cursor": 1
+    }
+   }
+  },
+  "entire": {
+   "query": "\"entire.io/gh\" -org:entireio",
+   "candidates": 263,
+   "visited": 263,
+   "eligible": 101,
+   "exhausted": true,
+   "funnel": {
+    "ok": 101,
+    "fork": 11,
+    "draft": 7,
+    "repo_cap": 142,
+    "archived": 2
+   },
+   "primary": {
+    "n": 50,
+    "repos": 13,
+    "body_link": {
+     "k": 50,
+     "n": 50,
+     "p": 1.0,
+     "lo": 0.9287,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 50,
+     "n": 50,
+     "p": 1.0,
+     "lo": 0.9287,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 3,
+     "n": 50,
+     "p": 0.06,
+     "lo": 0.0206,
+     "hi": 0.1622
+    },
+    "ai_review": {
+     "k": 30,
+     "n": 50,
+     "p": 0.6,
+     "lo": 0.4618,
+     "hi": 0.7239
+    },
+    "merged_14d": {
+     "k": 48,
+     "n": 50,
+     "p": 0.96,
+     "lo": 0.8654,
+     "hi": 0.989
+    },
+    "merged_without_human_review": {
+     "k": 45,
+     "n": 50,
+     "p": 0.9,
+     "lo": 0.7864,
+     "hi": 0.9565
+    },
+    "human_touch": {
+     "k": 9,
+     "n": 50,
+     "p": 0.18,
+     "lo": 0.0977,
+     "hi": 0.308
+    },
+    "review_class": {
+     "ai_only": 28,
+     "none": 19,
+     "human": 3
+    },
+    "timing": {
+     "within_24h": {
+      "k": 2,
+      "n": 50,
+      "p": 0.04,
+      "lo": 0.011,
+      "hi": 0.1346
+     },
+     "within_72h": {
+      "k": 2,
+      "n": 50,
+      "p": 0.04,
+      "lo": 0.011,
+      "hi": 0.1346
+     },
+     "within_14d": {
+      "k": 3,
+      "n": 50,
+      "p": 0.06,
+      "lo": 0.0206,
+      "hi": 0.1622
+     },
+     "median_hours_among_reviewed": 6.7
+    },
+    "tool_mix": {
+     "claude": 32,
+     "entire_only": 18
+    }
+   },
+   "all_eligible": {
+    "n": 101,
+    "repos": 34,
+    "body_link": {
+     "k": 101,
+     "n": 101,
+     "p": 1.0,
+     "lo": 0.9634,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 101,
+     "n": 101,
+     "p": 1.0,
+     "lo": 0.9634,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 3,
+     "n": 101,
+     "p": 0.0297,
+     "lo": 0.0102,
+     "hi": 0.0837
+    },
+    "ai_review": {
+     "k": 54,
+     "n": 101,
+     "p": 0.5347,
+     "lo": 0.4379,
+     "hi": 0.6289
+    },
+    "merged_14d": {
+     "k": 98,
+     "n": 101,
+     "p": 0.9703,
+     "lo": 0.9163,
+     "hi": 0.9898
+    },
+    "merged_without_human_review": {
+     "k": 95,
+     "n": 101,
+     "p": 0.9406,
+     "lo": 0.8764,
+     "hi": 0.9725
+    },
+    "human_touch": {
+     "k": 12,
+     "n": 101,
+     "p": 0.1188,
+     "lo": 0.0693,
+     "hi": 0.1963
+    },
+    "review_class": {
+     "ai_only": 52,
+     "none": 46,
+     "human": 3
+    },
+    "timing": {
+     "within_24h": {
+      "k": 2,
+      "n": 101,
+      "p": 0.0198,
+      "lo": 0.0054,
+      "hi": 0.0693
+     },
+     "within_72h": {
+      "k": 2,
+      "n": 101,
+      "p": 0.0198,
+      "lo": 0.0054,
+      "hi": 0.0693
+     },
+     "within_14d": {
+      "k": 3,
+      "n": 101,
+      "p": 0.0297,
+      "lo": 0.0102,
+      "hi": 0.0837
+     },
+     "median_hours_among_reviewed": 6.7
+    },
+    "tool_mix": {
+     "claude": 58,
+     "entire_only": 43
+    }
+   }
+  },
+  "cursor": {
+   "query": "\"cursor.com/agents\"",
+   "candidates": 12618,
+   "visited": 2922,
+   "eligible": 1992,
+   "exhausted": false,
+   "funnel": {
+    "fork": 191,
+    "ok": 1992,
+    "draft": 679,
+    "archived": 7,
+    "repo_cap": 53
+   },
+   "primary": {
+    "n": 300,
+    "repos": 231,
+    "body_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 300,
+     "n": 300,
+     "p": 1.0,
+     "lo": 0.9874,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 16,
+     "n": 300,
+     "p": 0.0533,
+     "lo": 0.0331,
+     "hi": 0.0849
+    },
+    "ai_review": {
+     "k": 68,
+     "n": 300,
+     "p": 0.2267,
+     "lo": 0.1829,
+     "hi": 0.2773
+    },
+    "merged_14d": {
+     "k": 265,
+     "n": 300,
+     "p": 0.8833,
+     "lo": 0.8421,
+     "hi": 0.9149
+    },
+    "merged_without_human_review": {
+     "k": 250,
+     "n": 300,
+     "p": 0.8333,
+     "lo": 0.787,
+     "hi": 0.8712
+    },
+    "human_touch": {
+     "k": 49,
+     "n": 300,
+     "p": 0.1633,
+     "lo": 0.1258,
+     "hi": 0.2094
+    },
+    "review_class": {
+     "none": 222,
+     "ai_only": 62,
+     "human": 16
+    },
+    "timing": {
+     "within_24h": {
+      "k": 12,
+      "n": 300,
+      "p": 0.04,
+      "lo": 0.023,
+      "hi": 0.0686
+     },
+     "within_72h": {
+      "k": 14,
+      "n": 300,
+      "p": 0.0467,
+      "lo": 0.028,
+      "hi": 0.0768
+     },
+     "within_14d": {
+      "k": 16,
+      "n": 300,
+      "p": 0.0533,
+      "lo": 0.0331,
+      "hi": 0.0849
+     },
+     "median_hours_among_reviewed": 2.9
+    },
+    "tool_mix": {
+     "cursor": 300
+    }
+   },
+   "all_eligible": {
+    "n": 1992,
+    "repos": 1523,
+    "body_link": {
+     "k": 1992,
+     "n": 1992,
+     "p": 1.0,
+     "lo": 0.9981,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 1992,
+     "n": 1992,
+     "p": 1.0,
+     "lo": 0.9981,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 16,
+     "n": 1992,
+     "p": 0.008,
+     "lo": 0.005,
+     "hi": 0.013
+    },
+    "ai_review": {
+     "k": 234,
+     "n": 1992,
+     "p": 0.1175,
+     "lo": 0.1041,
+     "hi": 0.1324
+    },
+    "merged_14d": {
+     "k": 1817,
+     "n": 1992,
+     "p": 0.9121,
+     "lo": 0.8989,
+     "hi": 0.9238
+    },
+    "merged_without_human_review": {
+     "k": 1802,
+     "n": 1992,
+     "p": 0.9046,
+     "lo": 0.8909,
+     "hi": 0.9168
+    },
+    "human_touch": {
+     "k": 60,
+     "n": 1992,
+     "p": 0.0301,
+     "lo": 0.0235,
+     "hi": 0.0386
+    },
+    "review_class": {
+     "none": 1748,
+     "ai_only": 228,
+     "human": 16
+    },
+    "timing": {
+     "within_24h": {
+      "k": 12,
+      "n": 1992,
+      "p": 0.006,
+      "lo": 0.0034,
+      "hi": 0.0105
+     },
+     "within_72h": {
+      "k": 14,
+      "n": 1992,
+      "p": 0.007,
+      "lo": 0.0042,
+      "hi": 0.0118
+     },
+     "within_14d": {
+      "k": 16,
+      "n": 1992,
+      "p": 0.008,
+      "lo": 0.005,
+      "hi": 0.013
+     },
+     "median_hours_among_reviewed": 2.9
+    },
+    "tool_mix": {
+     "cursor": 1992
+    }
+   }
+  },
+  "codex": {
+   "query": "\"chatgpt.com/codex\"",
+   "candidates": 257,
+   "visited": 257,
+   "eligible": 59,
+   "exhausted": true,
+   "funnel": {
+    "ok": 59,
+    "draft": 6,
+    "repo_cap": 189,
+    "fork": 3
+   },
+   "primary": {
+    "n": 29,
+    "repos": 12,
+    "body_link": {
+     "k": 29,
+     "n": 29,
+     "p": 1.0,
+     "lo": 0.883,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 29,
+     "n": 29,
+     "p": 1.0,
+     "lo": 0.883,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 2,
+     "n": 29,
+     "p": 0.069,
+     "lo": 0.0191,
+     "hi": 0.2196
+    },
+    "ai_review": {
+     "k": 0,
+     "n": 29,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.117
+    },
+    "merged_14d": {
+     "k": 27,
+     "n": 29,
+     "p": 0.931,
+     "lo": 0.7804,
+     "hi": 0.9809
+    },
+    "merged_without_human_review": {
+     "k": 25,
+     "n": 29,
+     "p": 0.8621,
+     "lo": 0.6944,
+     "hi": 0.945
+    },
+    "human_touch": {
+     "k": 25,
+     "n": 29,
+     "p": 0.8621,
+     "lo": 0.6944,
+     "hi": 0.945
+    },
+    "review_class": {
+     "none": 27,
+     "human": 2
+    },
+    "timing": {
+     "within_24h": {
+      "k": 2,
+      "n": 29,
+      "p": 0.069,
+      "lo": 0.0191,
+      "hi": 0.2196
+     },
+     "within_72h": {
+      "k": 2,
+      "n": 29,
+      "p": 0.069,
+      "lo": 0.0191,
+      "hi": 0.2196
+     },
+     "within_14d": {
+      "k": 2,
+      "n": 29,
+      "p": 0.069,
+      "lo": 0.0191,
+      "hi": 0.2196
+     },
+     "median_hours_among_reviewed": 0.2
+    },
+    "tool_mix": {
+     "codex": 29
+    }
+   },
+   "all_eligible": {
+    "n": 59,
+    "repos": 29,
+    "body_link": {
+     "k": 59,
+     "n": 59,
+     "p": 1.0,
+     "lo": 0.9389,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 59,
+     "n": 59,
+     "p": 1.0,
+     "lo": 0.9389,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 2,
+     "n": 59,
+     "p": 0.0339,
+     "lo": 0.0093,
+     "hi": 0.1154
+    },
+    "ai_review": {
+     "k": 13,
+     "n": 59,
+     "p": 0.2203,
+     "lo": 0.1335,
+     "hi": 0.3413
+    },
+    "merged_14d": {
+     "k": 48,
+     "n": 59,
+     "p": 0.8136,
+     "lo": 0.6962,
+     "hi": 0.8926
+    },
+    "merged_without_human_review": {
+     "k": 46,
+     "n": 59,
+     "p": 0.7797,
+     "lo": 0.6587,
+     "hi": 0.8665
+    },
+    "human_touch": {
+     "k": 25,
+     "n": 59,
+     "p": 0.4237,
+     "lo": 0.3061,
+     "hi": 0.5507
+    },
+    "review_class": {
+     "none": 44,
+     "ai_only": 13,
+     "human": 2
+    },
+    "timing": {
+     "within_24h": {
+      "k": 2,
+      "n": 59,
+      "p": 0.0339,
+      "lo": 0.0093,
+      "hi": 0.1154
+     },
+     "within_72h": {
+      "k": 2,
+      "n": 59,
+      "p": 0.0339,
+      "lo": 0.0093,
+      "hi": 0.1154
+     },
+     "within_14d": {
+      "k": 2,
+      "n": 59,
+      "p": 0.0339,
+      "lo": 0.0093,
+      "hi": 0.1154
+     },
+     "median_hours_among_reviewed": 0.2
+    },
+    "tool_mix": {
+     "codex": 59
+    }
+   }
+  },
+  "copilot": {
+   "query": "author:app/copilot-swe-agent",
+   "candidates": 6382,
+   "visited": 2062,
+   "eligible": 1421,
+   "exhausted": false,
+   "funnel": {
+    "draft": 429,
+    "fork": 154,
+    "ok": 1421,
+    "archived": 5,
+    "repo_cap": 52,
+    "missing": 1
+   },
+   "primary": {
+    "n": 300,
+    "repos": 236,
+    "body_link": {
+     "k": 0,
+     "n": 300,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0126
+    },
+    "any_link": {
+     "k": 2,
+     "n": 300,
+     "p": 0.0067,
+     "lo": 0.0018,
+     "hi": 0.024
+    },
+    "human_review": {
+     "k": 131,
+     "n": 300,
+     "p": 0.4367,
+     "lo": 0.3817,
+     "hi": 0.4932
+    },
+    "ai_review": {
+     "k": 110,
+     "n": 300,
+     "p": 0.3667,
+     "lo": 0.3141,
+     "hi": 0.4226
+    },
+    "merged_14d": {
+     "k": 274,
+     "n": 300,
+     "p": 0.9133,
+     "lo": 0.876,
+     "hi": 0.9402
+    },
+    "merged_without_human_review": {
+     "k": 158,
+     "n": 300,
+     "p": 0.5267,
+     "lo": 0.4702,
+     "hi": 0.5825
+    },
+    "human_touch": {
+     "k": 288,
+     "n": 300,
+     "p": 0.96,
+     "lo": 0.9314,
+     "hi": 0.977
+    },
+    "review_class": {
+     "ai_only": 45,
+     "none": 124,
+     "human": 131
+    },
+    "timing": {
+     "within_24h": {
+      "k": 116,
+      "n": 300,
+      "p": 0.3867,
+      "lo": 0.3333,
+      "hi": 0.4429
+     },
+     "within_72h": {
+      "k": 122,
+      "n": 300,
+      "p": 0.4067,
+      "lo": 0.3526,
+      "hi": 0.4631
+     },
+     "within_14d": {
+      "k": 131,
+      "n": 300,
+      "p": 0.4367,
+      "lo": 0.3817,
+      "hi": 0.4932
+     },
+     "median_hours_among_reviewed": 0.7
+    },
+    "tool_mix": {
+     "copilot": 300
+    }
+   },
+   "all_eligible": {
+    "n": 1421,
+    "repos": 1101,
+    "body_link": {
+     "k": 2,
+     "n": 1421,
+     "p": 0.0014,
+     "lo": 0.0004,
+     "hi": 0.0051
+    },
+    "any_link": {
+     "k": 9,
+     "n": 1421,
+     "p": 0.0063,
+     "lo": 0.0033,
+     "hi": 0.012
+    },
+    "human_review": {
+     "k": 429,
+     "n": 1421,
+     "p": 0.3019,
+     "lo": 0.2786,
+     "hi": 0.3263
+    },
+    "ai_review": {
+     "k": 434,
+     "n": 1421,
+     "p": 0.3054,
+     "lo": 0.282,
+     "hi": 0.3299
+    },
+    "merged_14d": {
+     "k": 1356,
+     "n": 1421,
+     "p": 0.9543,
+     "lo": 0.9421,
+     "hi": 0.9639
+    },
+    "merged_without_human_review": {
+     "k": 963,
+     "n": 1421,
+     "p": 0.6777,
+     "lo": 0.6529,
+     "hi": 0.7015
+    },
+    "human_touch": {
+     "k": 1387,
+     "n": 1421,
+     "p": 0.9761,
+     "lo": 0.9668,
+     "hi": 0.9828
+    },
+    "review_class": {
+     "human": 429,
+     "ai_only": 256,
+     "none": 736
+    },
+    "timing": {
+     "within_24h": {
+      "k": 402,
+      "n": 1421,
+      "p": 0.2829,
+      "lo": 0.2601,
+      "hi": 0.3069
+     },
+     "within_72h": {
+      "k": 417,
+      "n": 1421,
+      "p": 0.2935,
+      "lo": 0.2704,
+      "hi": 0.3177
+     },
+     "within_14d": {
+      "k": 429,
+      "n": 1421,
+      "p": 0.3019,
+      "lo": 0.2786,
+      "hi": 0.3263
+     },
+     "median_hours_among_reviewed": 0.3
+    },
+    "tool_mix": {
+     "copilot": 1421
+    }
+   }
+  },
+  "devin": {
+   "query": "author:app/devin-ai-integration",
+   "candidates": 3468,
+   "visited": 2728,
+   "eligible": 1412,
+   "exhausted": false,
+   "funnel": {
+    "ok": 1412,
+    "fork": 450,
+    "archived": 38,
+    "repo_cap": 799,
+    "draft": 29
+   },
+   "primary": {
+    "n": 300,
+    "repos": 138,
+    "body_link": {
+     "k": 268,
+     "n": 300,
+     "p": 0.8933,
+     "lo": 0.8533,
+     "hi": 0.9234
+    },
+    "any_link": {
+     "k": 268,
+     "n": 300,
+     "p": 0.8933,
+     "lo": 0.8533,
+     "hi": 0.9234
+    },
+    "human_review": {
+     "k": 80,
+     "n": 300,
+     "p": 0.2667,
+     "lo": 0.2198,
+     "hi": 0.3194
+    },
+    "ai_review": {
+     "k": 54,
+     "n": 300,
+     "p": 0.18,
+     "lo": 0.1407,
+     "hi": 0.2274
+    },
+    "merged_14d": {
+     "k": 244,
+     "n": 300,
+     "p": 0.8133,
+     "lo": 0.7654,
+     "hi": 0.8534
+    },
+    "merged_without_human_review": {
+     "k": 169,
+     "n": 300,
+     "p": 0.5633,
+     "lo": 0.5068,
+     "hi": 0.6183
+    },
+    "human_touch": {
+     "k": 230,
+     "n": 300,
+     "p": 0.7667,
+     "lo": 0.7156,
+     "hi": 0.811
+    },
+    "review_class": {
+     "none": 190,
+     "human": 80,
+     "ai_only": 30
+    },
+    "timing": {
+     "within_24h": {
+      "k": 62,
+      "n": 300,
+      "p": 0.2067,
+      "lo": 0.1647,
+      "hi": 0.2561
+     },
+     "within_72h": {
+      "k": 71,
+      "n": 300,
+      "p": 0.2367,
+      "lo": 0.1921,
+      "hi": 0.2879
+     },
+     "within_14d": {
+      "k": 80,
+      "n": 300,
+      "p": 0.2667,
+      "lo": 0.2198,
+      "hi": 0.3194
+     },
+     "median_hours_among_reviewed": 0.9
+    },
+    "tool_mix": {
+     "devin": 300
+    }
+   },
+   "all_eligible": {
+    "n": 1412,
+    "repos": 708,
+    "body_link": {
+     "k": 1348,
+     "n": 1412,
+     "p": 0.9547,
+     "lo": 0.9425,
+     "hi": 0.9643
+    },
+    "any_link": {
+     "k": 1348,
+     "n": 1412,
+     "p": 0.9547,
+     "lo": 0.9425,
+     "hi": 0.9643
+    },
+    "human_review": {
+     "k": 132,
+     "n": 1412,
+     "p": 0.0935,
+     "lo": 0.0794,
+     "hi": 0.1098
+    },
+    "ai_review": {
+     "k": 80,
+     "n": 1412,
+     "p": 0.0567,
+     "lo": 0.0458,
+     "hi": 0.07
+    },
+    "merged_14d": {
+     "k": 1123,
+     "n": 1412,
+     "p": 0.7953,
+     "lo": 0.7735,
+     "hi": 0.8156
+    },
+    "merged_without_human_review": {
+     "k": 999,
+     "n": 1412,
+     "p": 0.7075,
+     "lo": 0.6832,
+     "hi": 0.7306
+    },
+    "human_touch": {
+     "k": 1070,
+     "n": 1412,
+     "p": 0.7578,
+     "lo": 0.7348,
+     "hi": 0.7794
+    },
+    "review_class": {
+     "none": 1227,
+     "human": 132,
+     "ai_only": 53
+    },
+    "timing": {
+     "within_24h": {
+      "k": 112,
+      "n": 1412,
+      "p": 0.0793,
+      "lo": 0.0663,
+      "hi": 0.0946
+     },
+     "within_72h": {
+      "k": 122,
+      "n": 1412,
+      "p": 0.0864,
+      "lo": 0.0728,
+      "hi": 0.1022
+     },
+     "within_14d": {
+      "k": 132,
+      "n": 1412,
+      "p": 0.0935,
+      "lo": 0.0794,
+      "hi": 0.1098
+     },
+     "median_hours_among_reviewed": 0.5
+    },
+    "tool_mix": {
+     "devin": 1412
+    }
+   }
+  }
+ },
+ "rq3": {
+  "primary/all": {
+   "linked": {
+    "n": 443,
+    "repos": 391,
+    "body_link": {
+     "k": 443,
+     "n": 443,
+     "p": 1.0,
+     "lo": 0.9914,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 443,
+     "n": 443,
+     "p": 1.0,
+     "lo": 0.9914,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 29,
+     "n": 443,
+     "p": 0.0655,
+     "lo": 0.046,
+     "hi": 0.0924
+    },
+    "ai_review": {
+     "k": 71,
+     "n": 443,
+     "p": 0.1603,
+     "lo": 0.1291,
+     "hi": 0.1973
+    },
+    "merged_14d": {
+     "k": 420,
+     "n": 443,
+     "p": 0.9481,
+     "lo": 0.9233,
+     "hi": 0.9652
+    },
+    "merged_without_human_review": {
+     "k": 393,
+     "n": 443,
+     "p": 0.8871,
+     "lo": 0.8543,
+     "hi": 0.9133
+    },
+    "human_touch": {
+     "k": 54,
+     "n": 443,
+     "p": 0.1219,
+     "lo": 0.0946,
+     "hi": 0.1557
+    },
+    "review_class": {
+     "none": 353,
+     "human": 29,
+     "ai_only": 61
+    },
+    "timing": {
+     "within_24h": {
+      "k": 18,
+      "n": 443,
+      "p": 0.0406,
+      "lo": 0.0259,
+      "hi": 0.0633
+     },
+     "within_72h": {
+      "k": 26,
+      "n": 443,
+      "p": 0.0587,
+      "lo": 0.0404,
+      "hi": 0.0846
+     },
+     "within_14d": {
+      "k": 29,
+      "n": 443,
+      "p": 0.0655,
+      "lo": 0.046,
+      "hi": 0.0924
+     },
+     "median_hours_among_reviewed": 7.9
+    },
+    "tool_mix": {
+     "claude": 443
+    }
+   },
+   "unlinked": {
+    "n": 187,
+    "repos": 185,
+    "body_link": {
+     "k": 0,
+     "n": 187,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0201
+    },
+    "any_link": {
+     "k": 7,
+     "n": 187,
+     "p": 0.0374,
+     "lo": 0.0182,
+     "hi": 0.0752
+    },
+    "human_review": {
+     "k": 29,
+     "n": 187,
+     "p": 0.1551,
+     "lo": 0.1102,
+     "hi": 0.2138
+    },
+    "ai_review": {
+     "k": 29,
+     "n": 187,
+     "p": 0.1551,
+     "lo": 0.1102,
+     "hi": 0.2138
+    },
+    "merged_14d": {
+     "k": 166,
+     "n": 187,
+     "p": 0.8877,
+     "lo": 0.8344,
+     "hi": 0.9254
+    },
+    "merged_without_human_review": {
+     "k": 141,
+     "n": 187,
+     "p": 0.754,
+     "lo": 0.6876,
+     "hi": 0.8102
+    },
+    "human_touch": {
+     "k": 43,
+     "n": 187,
+     "p": 0.2299,
+     "lo": 0.1754,
+     "hi": 0.2953
+    },
+    "review_class": {
+     "human": 29,
+     "none": 138,
+     "ai_only": 20
+    },
+    "timing": {
+     "within_24h": {
+      "k": 23,
+      "n": 187,
+      "p": 0.123,
+      "lo": 0.0834,
+      "hi": 0.1778
+     },
+     "within_72h": {
+      "k": 25,
+      "n": 187,
+      "p": 0.1337,
+      "lo": 0.0922,
+      "hi": 0.1899
+     },
+     "within_14d": {
+      "k": 29,
+      "n": 187,
+      "p": 0.1551,
+      "lo": 0.1102,
+      "hi": 0.2138
+     },
+     "median_hours_among_reviewed": 2.9
+    },
+    "tool_mix": {
+     "claude": 187
+    }
+   },
+   "diff": {
+    "human_review": {
+     "diff": -0.0896,
+     "lo": -0.1435,
+     "hi": -0.0342,
+     "repos": 567,
+     "draws": 2000
+    },
+    "merged_14d": {
+     "diff": 0.0604,
+     "lo": 0.0115,
+     "hi": 0.1114,
+     "repos": 567,
+     "draws": 2000
+    },
+    "human_touch": {
+     "diff": -0.1081,
+     "lo": -0.1735,
+     "hi": -0.0432,
+     "repos": 567,
+     "draws": 2000
+    }
+   }
+  },
+  "primary/mixed_repos": {
+   "linked": {
+    "n": 11,
+    "repos": 9,
+    "body_link": {
+     "k": 11,
+     "n": 11,
+     "p": 1.0,
+     "lo": 0.7412,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 11,
+     "n": 11,
+     "p": 1.0,
+     "lo": 0.7412,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 2,
+     "n": 11,
+     "p": 0.1818,
+     "lo": 0.0514,
+     "hi": 0.477
+    },
+    "ai_review": {
+     "k": 3,
+     "n": 11,
+     "p": 0.2727,
+     "lo": 0.0975,
+     "hi": 0.5656
+    },
+    "merged_14d": {
+     "k": 10,
+     "n": 11,
+     "p": 0.9091,
+     "lo": 0.6226,
+     "hi": 0.9838
+    },
+    "merged_without_human_review": {
+     "k": 8,
+     "n": 11,
+     "p": 0.7273,
+     "lo": 0.4344,
+     "hi": 0.9025
+    },
+    "human_touch": {
+     "k": 3,
+     "n": 11,
+     "p": 0.2727,
+     "lo": 0.0975,
+     "hi": 0.5656
+    },
+    "review_class": {
+     "human": 2,
+     "none": 8,
+     "ai_only": 1
+    },
+    "timing": {
+     "within_24h": {
+      "k": 1,
+      "n": 11,
+      "p": 0.0909,
+      "lo": 0.0162,
+      "hi": 0.3774
+     },
+     "within_72h": {
+      "k": 2,
+      "n": 11,
+      "p": 0.1818,
+      "lo": 0.0514,
+      "hi": 0.477
+     },
+     "within_14d": {
+      "k": 2,
+      "n": 11,
+      "p": 0.1818,
+      "lo": 0.0514,
+      "hi": 0.477
+     },
+     "median_hours_among_reviewed": 21.5
+    },
+    "tool_mix": {
+     "claude": 11
+    }
+   },
+   "unlinked": {
+    "n": 9,
+    "repos": 9,
+    "body_link": {
+     "k": 0,
+     "n": 9,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2991
+    },
+    "any_link": {
+     "k": 1,
+     "n": 9,
+     "p": 0.1111,
+     "lo": 0.0199,
+     "hi": 0.435
+    },
+    "human_review": {
+     "k": 0,
+     "n": 9,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2991
+    },
+    "ai_review": {
+     "k": 2,
+     "n": 9,
+     "p": 0.2222,
+     "lo": 0.0632,
+     "hi": 0.5474
+    },
+    "merged_14d": {
+     "k": 8,
+     "n": 9,
+     "p": 0.8889,
+     "lo": 0.565,
+     "hi": 0.9801
+    },
+    "merged_without_human_review": {
+     "k": 8,
+     "n": 9,
+     "p": 0.8889,
+     "lo": 0.565,
+     "hi": 0.9801
+    },
+    "human_touch": {
+     "k": 1,
+     "n": 9,
+     "p": 0.1111,
+     "lo": 0.0199,
+     "hi": 0.435
+    },
+    "review_class": {
+     "none": 7,
+     "ai_only": 2
+    },
+    "timing": {
+     "within_24h": {
+      "k": 0,
+      "n": 9,
+      "p": 0.0,
+      "lo": 0.0,
+      "hi": 0.2991
+     },
+     "within_72h": {
+      "k": 0,
+      "n": 9,
+      "p": 0.0,
+      "lo": 0.0,
+      "hi": 0.2991
+     },
+     "within_14d": {
+      "k": 0,
+      "n": 9,
+      "p": 0.0,
+      "lo": 0.0,
+      "hi": 0.2991
+     },
+     "median_hours_among_reviewed": null
+    },
+    "tool_mix": {
+     "claude": 9
+    }
+   },
+   "diff": {
+    "human_review": {
+     "diff": 0.1818,
+     "lo": 0.0,
+     "hi": 0.5,
+     "repos": 9,
+     "draws": 2000
+    },
+    "merged_14d": {
+     "diff": 0.0202,
+     "lo": -0.2308,
+     "hi": 0.3333,
+     "repos": 9,
+     "draws": 2000
+    },
+    "human_touch": {
+     "diff": 0.1616,
+     "lo": -0.0222,
+     "hi": 0.4,
+     "repos": 9,
+     "draws": 2000
+    }
+   }
+  },
+  "all_eligible/all": {
+   "linked": {
+    "n": 1869,
+    "repos": 1720,
+    "body_link": {
+     "k": 1869,
+     "n": 1869,
+     "p": 1.0,
+     "lo": 0.9979,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 1869,
+     "n": 1869,
+     "p": 1.0,
+     "lo": 0.9979,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 32,
+     "n": 1869,
+     "p": 0.0171,
+     "lo": 0.0122,
+     "hi": 0.0241
+    },
+    "ai_review": {
+     "k": 228,
+     "n": 1869,
+     "p": 0.122,
+     "lo": 0.1079,
+     "hi": 0.1376
+    },
+    "merged_14d": {
+     "k": 1797,
+     "n": 1869,
+     "p": 0.9615,
+     "lo": 0.9518,
+     "hi": 0.9693
+    },
+    "merged_without_human_review": {
+     "k": 1767,
+     "n": 1869,
+     "p": 0.9454,
+     "lo": 0.9342,
+     "hi": 0.9548
+    },
+    "human_touch": {
+     "k": 67,
+     "n": 1869,
+     "p": 0.0358,
+     "lo": 0.0283,
+     "hi": 0.0453
+    },
+    "review_class": {
+     "none": 1619,
+     "human": 32,
+     "ai_only": 218
+    },
+    "timing": {
+     "within_24h": {
+      "k": 21,
+      "n": 1869,
+      "p": 0.0112,
+      "lo": 0.0074,
+      "hi": 0.0171
+     },
+     "within_72h": {
+      "k": 29,
+      "n": 1869,
+      "p": 0.0155,
+      "lo": 0.0108,
+      "hi": 0.0222
+     },
+     "within_14d": {
+      "k": 32,
+      "n": 1869,
+      "p": 0.0171,
+      "lo": 0.0122,
+      "hi": 0.0241
+     },
+     "median_hours_among_reviewed": 3.5
+    },
+    "tool_mix": {
+     "claude": 1869
+    }
+   },
+   "unlinked": {
+    "n": 589,
+    "repos": 578,
+    "body_link": {
+     "k": 0,
+     "n": 589,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.0065
+    },
+    "any_link": {
+     "k": 24,
+     "n": 589,
+     "p": 0.0407,
+     "lo": 0.0275,
+     "hi": 0.0599
+    },
+    "human_review": {
+     "k": 31,
+     "n": 589,
+     "p": 0.0526,
+     "lo": 0.0373,
+     "hi": 0.0737
+    },
+    "ai_review": {
+     "k": 58,
+     "n": 589,
+     "p": 0.0985,
+     "lo": 0.0769,
+     "hi": 0.1252
+    },
+    "merged_14d": {
+     "k": 547,
+     "n": 589,
+     "p": 0.9287,
+     "lo": 0.905,
+     "hi": 0.9468
+    },
+    "merged_without_human_review": {
+     "k": 520,
+     "n": 589,
+     "p": 0.8829,
+     "lo": 0.8544,
+     "hi": 0.9064
+    },
+    "human_touch": {
+     "k": 49,
+     "n": 589,
+     "p": 0.0832,
+     "lo": 0.0635,
+     "hi": 0.1083
+    },
+    "review_class": {
+     "human": 31,
+     "none": 509,
+     "ai_only": 49
+    },
+    "timing": {
+     "within_24h": {
+      "k": 24,
+      "n": 589,
+      "p": 0.0407,
+      "lo": 0.0275,
+      "hi": 0.0599
+     },
+     "within_72h": {
+      "k": 27,
+      "n": 589,
+      "p": 0.0458,
+      "lo": 0.0317,
+      "hi": 0.0659
+     },
+     "within_14d": {
+      "k": 31,
+      "n": 589,
+      "p": 0.0526,
+      "lo": 0.0373,
+      "hi": 0.0737
+     },
+     "median_hours_among_reviewed": 2.9
+    },
+    "tool_mix": {
+     "claude": 589
+    }
+   },
+   "diff": {
+    "human_review": {
+     "diff": -0.0355,
+     "lo": -0.0542,
+     "hi": -0.0179,
+     "repos": 2286,
+     "draws": 2000
+    },
+    "merged_14d": {
+     "diff": 0.0328,
+     "lo": 0.0115,
+     "hi": 0.0565,
+     "repos": 2286,
+     "draws": 2000
+    },
+    "human_touch": {
+     "diff": -0.0473,
+     "lo": -0.0717,
+     "hi": -0.022,
+     "repos": 2286,
+     "draws": 2000
+    }
+   }
+  },
+  "all_eligible/mixed_repos": {
+   "linked": {
+    "n": 14,
+    "repos": 12,
+    "body_link": {
+     "k": 14,
+     "n": 14,
+     "p": 1.0,
+     "lo": 0.7847,
+     "hi": 1.0
+    },
+    "any_link": {
+     "k": 14,
+     "n": 14,
+     "p": 1.0,
+     "lo": 0.7847,
+     "hi": 1.0
+    },
+    "human_review": {
+     "k": 2,
+     "n": 14,
+     "p": 0.1429,
+     "lo": 0.0401,
+     "hi": 0.3994
+    },
+    "ai_review": {
+     "k": 3,
+     "n": 14,
+     "p": 0.2143,
+     "lo": 0.0757,
+     "hi": 0.4759
+    },
+    "merged_14d": {
+     "k": 13,
+     "n": 14,
+     "p": 0.9286,
+     "lo": 0.6853,
+     "hi": 0.9873
+    },
+    "merged_without_human_review": {
+     "k": 11,
+     "n": 14,
+     "p": 0.7857,
+     "lo": 0.5241,
+     "hi": 0.9243
+    },
+    "human_touch": {
+     "k": 3,
+     "n": 14,
+     "p": 0.2143,
+     "lo": 0.0757,
+     "hi": 0.4759
+    },
+    "review_class": {
+     "human": 2,
+     "none": 11,
+     "ai_only": 1
+    },
+    "timing": {
+     "within_24h": {
+      "k": 1,
+      "n": 14,
+      "p": 0.0714,
+      "lo": 0.0127,
+      "hi": 0.3147
+     },
+     "within_72h": {
+      "k": 2,
+      "n": 14,
+      "p": 0.1429,
+      "lo": 0.0401,
+      "hi": 0.3994
+     },
+     "within_14d": {
+      "k": 2,
+      "n": 14,
+      "p": 0.1429,
+      "lo": 0.0401,
+      "hi": 0.3994
+     },
+     "median_hours_among_reviewed": 21.5
+    },
+    "tool_mix": {
+     "claude": 14
+    }
+   },
+   "unlinked": {
+    "n": 12,
+    "repos": 12,
+    "body_link": {
+     "k": 0,
+     "n": 12,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2425
+    },
+    "any_link": {
+     "k": 2,
+     "n": 12,
+     "p": 0.1667,
+     "lo": 0.047,
+     "hi": 0.448
+    },
+    "human_review": {
+     "k": 0,
+     "n": 12,
+     "p": 0.0,
+     "lo": 0.0,
+     "hi": 0.2425
+    },
+    "ai_review": {
+     "k": 2,
+     "n": 12,
+     "p": 0.1667,
+     "lo": 0.047,
+     "hi": 0.448
+    },
+    "merged_14d": {
+     "k": 11,
+     "n": 12,
+     "p": 0.9167,
+     "lo": 0.6461,
+     "hi": 0.9851
+    },
+    "merged_without_human_review": {
+     "k": 11,
+     "n": 12,
+     "p": 0.9167,
+     "lo": 0.6461,
+     "hi": 0.9851
+    },
+    "human_touch": {
+     "k": 1,
+     "n": 12,
+     "p": 0.0833,
+     "lo": 0.0149,
+     "hi": 0.3539
+    },
+    "review_class": {
+     "none": 10,
+     "ai_only": 2
+    },
+    "timing": {
+     "within_24h": {
+      "k": 0,
+      "n": 12,
+      "p": 0.0,
+      "lo": 0.0,
+      "hi": 0.2425
+     },
+     "within_72h": {
+      "k": 0,
+      "n": 12,
+      "p": 0.0,
+      "lo": 0.0,
+      "hi": 0.2425
+     },
+     "within_14d": {
+      "k": 0,
+      "n": 12,
+      "p": 0.0,
+      "lo": 0.0,
+      "hi": 0.2425
+     },
+     "median_hours_among_reviewed": null
+    },
+    "tool_mix": {
+     "claude": 12
+    }
+   },
+   "diff": {
+    "human_review": {
+     "diff": 0.1429,
+     "lo": 0.0,
+     "hi": 0.3571,
+     "repos": 12,
+     "draws": 2000
+    },
+    "merged_14d": {
+     "diff": 0.0119,
+     "lo": -0.1875,
+     "hi": 0.25,
+     "repos": 12,
+     "draws": 2000
+    },
+    "human_touch": {
+     "diff": 0.131,
+     "lo": -0.0128,
+     "hi": 0.3167,
+     "repos": 12,
+     "draws": 2000
+    }
+   }
+  }
+ },
+ "rq4": {
+  "candidate_repos": 47,
+  "truncated_repos": 1,
+  "included_repos": 11,
+  "included_owners": 5,
+  "largest_owner_share_of_prs": 0.7653,
+  "before": {
+   "n": 637,
+   "repos": 11,
+   "body_link": {
+    "k": 35,
+    "n": 637,
+    "p": 0.0549,
+    "lo": 0.0398,
+    "hi": 0.0755
+   },
+   "any_link": {
+    "k": 186,
+    "n": 637,
+    "p": 0.292,
+    "lo": 0.258,
+    "hi": 0.3285
+   },
+   "human_review": {
+    "k": 33,
+    "n": 637,
+    "p": 0.0518,
+    "lo": 0.0371,
+    "hi": 0.0719
+   },
+   "ai_review": {
+    "k": 402,
+    "n": 637,
+    "p": 0.6311,
+    "lo": 0.5929,
+    "hi": 0.6677
+   },
+   "merged_14d": {
+    "k": 599,
+    "n": 637,
+    "p": 0.9403,
+    "lo": 0.9192,
+    "hi": 0.9562
+   },
+   "merged_without_human_review": {
+    "k": 576,
+    "n": 637,
+    "p": 0.9042,
+    "lo": 0.8789,
+    "hi": 0.9247
+   },
+   "human_touch": {
+    "k": 122,
+    "n": 637,
+    "p": 0.1915,
+    "lo": 0.1628,
+    "hi": 0.2239
+   },
+   "review_class": {
+    "human": 33,
+    "none": 232,
+    "ai_only": 372
+   },
+   "timing": {
+    "within_24h": {
+     "k": 13,
+     "n": 637,
+     "p": 0.0204,
+     "lo": 0.012,
+     "hi": 0.0346
+    },
+    "within_72h": {
+     "k": 19,
+     "n": 637,
+     "p": 0.0298,
+     "lo": 0.0192,
+     "hi": 0.0461
+    },
+    "within_14d": {
+     "k": 33,
+     "n": 637,
+     "p": 0.0518,
+     "lo": 0.0371,
+     "hi": 0.0719
+    },
+    "median_hours_among_reviewed": 27.7
+   },
+   "tool_mix": {
+    "claude": 474,
+    "codex": 2,
+    "entire_only": 136,
+    "cursor": 23,
+    "copilot": 2
+   }
+  },
+  "after": {
+   "n": 164,
+   "repos": 11,
+   "body_link": {
+    "k": 101,
+    "n": 164,
+    "p": 0.6159,
+    "lo": 0.5396,
+    "hi": 0.6868
+   },
+   "any_link": {
+    "k": 124,
+    "n": 164,
+    "p": 0.7561,
+    "lo": 0.685,
+    "hi": 0.8155
+   },
+   "human_review": {
+    "k": 40,
+    "n": 164,
+    "p": 0.2439,
+    "lo": 0.1845,
+    "hi": 0.315
+   },
+   "ai_review": {
+    "k": 133,
+    "n": 164,
+    "p": 0.811,
+    "lo": 0.7442,
+    "hi": 0.8635
+   },
+   "merged_14d": {
+    "k": 126,
+    "n": 164,
+    "p": 0.7683,
+    "lo": 0.698,
+    "hi": 0.8263
+   },
+   "merged_without_human_review": {
+    "k": 104,
+    "n": 164,
+    "p": 0.6341,
+    "lo": 0.5581,
+    "hi": 0.704
+   },
+   "human_touch": {
+    "k": 63,
+    "n": 164,
+    "p": 0.3841,
+    "lo": 0.3132,
+    "hi": 0.4604
+   },
+   "review_class": {
+    "human": 40,
+    "ai_only": 95,
+    "none": 29
+   },
+   "timing": {
+    "within_24h": {
+     "k": 16,
+     "n": 164,
+     "p": 0.0976,
+     "lo": 0.0609,
+     "hi": 0.1526
+    },
+    "within_72h": {
+     "k": 22,
+     "n": 164,
+     "p": 0.1341,
+     "lo": 0.0903,
+     "hi": 0.1948
+    },
+    "within_14d": {
+     "k": 40,
+     "n": 164,
+     "p": 0.2439,
+     "lo": 0.1845,
+     "hi": 0.315
+    },
+    "median_hours_among_reviewed": 62.6
+   },
+   "tool_mix": {
+    "claude": 105,
+    "entire_only": 54,
+    "copilot": 3,
+    "cursor": 2
+   }
+  },
+  "diff_after_minus_before": {
+   "human_review": {
+    "diff": 0.1921,
+    "lo": -0.0077,
+    "hi": 0.3043,
+    "repos": 11,
+    "draws": 2000
+   },
+   "ai_review": {
+    "diff": 0.1799,
+    "lo": 0.0512,
+    "hi": 0.2663,
+    "repos": 11,
+    "draws": 2000
+   },
+   "merged_14d": {
+    "diff": -0.1721,
+    "lo": -0.287,
+    "hi": 0.0418,
+    "repos": 11,
+    "draws": 2000
+   },
+   "merged_without_human_review": {
+    "diff": -0.2701,
+    "lo": -0.4189,
+    "hi": 0.0463,
+    "repos": 11,
+    "draws": 2000
+   },
+   "human_touch": {
+    "diff": 0.1926,
+    "lo": -0.0633,
+    "hi": 0.3403,
+    "repos": 11,
+    "draws": 2000
+   }
+  },
+  "after_excluding_largest_owner": {
+   "n": 92,
+   "repos": 4,
+   "body_link": {
+    "k": 38,
+    "n": 92,
+    "p": 0.413,
+    "lo": 0.3179,
+    "hi": 0.5152
+   },
+   "any_link": {
+    "k": 60,
+    "n": 92,
+    "p": 0.6522,
+    "lo": 0.5505,
+    "hi": 0.7416
+   },
+   "human_review": {
+    "k": 40,
+    "n": 92,
+    "p": 0.4348,
+    "lo": 0.3381,
+    "hi": 0.5367
+   },
+   "ai_review": {
+    "k": 82,
+    "n": 92,
+    "p": 0.8913,
+    "lo": 0.8114,
+    "hi": 0.9399
+   },
+   "merged_14d": {
+    "k": 54,
+    "n": 92,
+    "p": 0.587,
+    "lo": 0.4848,
+    "hi": 0.6821
+   },
+   "merged_without_human_review": {
+    "k": 32,
+    "n": 92,
+    "p": 0.3478,
+    "lo": 0.2584,
+    "hi": 0.4495
+   },
+   "human_touch": {
+    "k": 53,
+    "n": 92,
+    "p": 0.5761,
+    "lo": 0.4741,
+    "hi": 0.672
+   },
+   "review_class": {
+    "human": 40,
+    "ai_only": 44,
+    "none": 8
+   },
+   "timing": {
+    "within_24h": {
+     "k": 16,
+     "n": 92,
+     "p": 0.1739,
+     "lo": 0.11,
+     "hi": 0.264
+    },
+    "within_72h": {
+     "k": 22,
+     "n": 92,
+     "p": 0.2391,
+     "lo": 0.1636,
+     "hi": 0.3356
+    },
+    "within_14d": {
+     "k": 40,
+     "n": 92,
+     "p": 0.4348,
+     "lo": 0.3381,
+     "hi": 0.5367
+    },
+    "median_hours_among_reviewed": 62.6
+   },
+   "tool_mix": {
+    "claude": 49,
+    "entire_only": 38,
+    "copilot": 3,
+    "cursor": 2
+   }
+  },
+  "before_excluding_largest_owner": {
+   "n": 96,
+   "repos": 4,
+   "body_link": {
+    "k": 10,
+    "n": 96,
+    "p": 0.1042,
+    "lo": 0.0576,
+    "hi": 0.1812
+   },
+   "any_link": {
+    "k": 22,
+    "n": 96,
+    "p": 0.2292,
+    "lo": 0.1565,
+    "hi": 0.3227
+   },
+   "human_review": {
+    "k": 30,
+    "n": 96,
+    "p": 0.3125,
+    "lo": 0.2285,
+    "hi": 0.4109
+   },
+   "ai_review": {
+    "k": 64,
+    "n": 96,
+    "p": 0.6667,
+    "lo": 0.5676,
+    "hi": 0.7529
+   },
+   "merged_14d": {
+    "k": 75,
+    "n": 96,
+    "p": 0.7812,
+    "lo": 0.6886,
+    "hi": 0.8522
+   },
+   "merged_without_human_review": {
+    "k": 55,
+    "n": 96,
+    "p": 0.5729,
+    "lo": 0.473,
+    "hi": 0.6672
+   },
+   "human_touch": {
+    "k": 34,
+    "n": 96,
+    "p": 0.3542,
+    "lo": 0.2658,
+    "hi": 0.4538
+   },
+   "review_class": {
+    "human": 30,
+    "none": 29,
+    "ai_only": 37
+   },
+   "timing": {
+    "within_24h": {
+     "k": 10,
+     "n": 96,
+     "p": 0.1042,
+     "lo": 0.0576,
+     "hi": 0.1812
+    },
+    "within_72h": {
+     "k": 16,
+     "n": 96,
+     "p": 0.1667,
+     "lo": 0.1053,
+     "hi": 0.2537
+    },
+    "within_14d": {
+     "k": 30,
+     "n": 96,
+     "p": 0.3125,
+     "lo": 0.2285,
+     "hi": 0.4109
+    },
+    "median_hours_among_reviewed": 38.4
+   },
+   "tool_mix": {
+    "claude": 88,
+    "codex": 2,
+    "copilot": 2,
+    "entire_only": 4
+   }
+  }
+ }
+}

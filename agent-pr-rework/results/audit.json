@@ -1,0 +1,420 @@
+{
+ "agreement": {
+  "rater1~rater2_ai": {
+   "confirmed": {
+    "agreement": 0.935,
+    "kappa": 0.846,
+    "kappa_ci": [
+     0.756,
+     0.92
+    ],
+    "n": 200
+   },
+   "defect_type": {
+    "agreement": 0.796,
+    "kappa": 0.756,
+    "kappa_ci": [
+     0.607,
+     0.886
+    ],
+    "n": 54
+   },
+   "how_missed": {
+    "agreement": 0.5,
+    "kappa": 0.404,
+    "kappa_ci": [
+     0.271,
+     0.54
+    ],
+    "n": 54
+   },
+   "introduced_by_pr": {
+    "agreement": 0.81,
+    "kappa": 0.701,
+    "kappa_ci": [
+     0.619,
+     0.777
+    ],
+    "n": 200
+   },
+   "is_defect": {
+    "agreement": 0.86,
+    "kappa": 0.723,
+    "kappa_ci": [
+     0.628,
+     0.81
+    ],
+    "n": 200
+   },
+   "severity": {
+    "agreement": 0.611,
+    "kappa": 0.491,
+    "kappa_ci": [
+     0.328,
+     0.65
+    ],
+    "n": 54
+   }
+  }
+ },
+ "coded": {
+  "rater1": 200,
+  "rater2": 0,
+  "rater2_ai": 200
+ },
+ "headline_rater": "rater1",
+ "human_subset": {
+  "coded_in_subset": 0,
+  "coded_outside_subset": 0,
+  "planned": 40
+ },
+ "raters": {
+  "rater1": {
+   "agent:bad_merge": {
+    "coded": 60,
+    "confirmed": {
+     "hi": 0.5427,
+     "k": 25,
+     "lo": 0.3006,
+     "n": 60,
+     "p": 0.4167
+    },
+    "defect_type": {
+     "build_ci": 3,
+     "config_dependency": 1,
+     "crash": 1,
+     "edge_case": 5,
+     "logic": 7,
+     "performance": 3,
+     "regression": 2,
+     "test_only": 3
+    },
+    "how_missed": {
+     "approved_without_comments": 2,
+     "environment_specific": 6,
+     "no_human_review": 11,
+     "no_tests": 1,
+     "outside_diff": 2,
+     "tests_insufficient": 3
+    },
+    "severity": {
+     "build_ci": 5,
+     "degraded": 13,
+     "minor": 2,
+     "user_facing": 5
+    }
+   },
+   "agent:loose_only": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.301,
+     "k": 2,
+     "lo": 0.0279,
+     "n": 20,
+     "p": 0.1
+    },
+    "defect_type": {
+     "edge_case": 2
+    },
+    "how_missed": {
+     "no_human_review": 1,
+     "tests_insufficient": 1
+    },
+    "severity": {
+     "degraded": 1,
+     "user_facing": 1
+    }
+   },
+   "agent:reworked_control": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.2361,
+     "k": 1,
+     "lo": 0.0089,
+     "n": 20,
+     "p": 0.05
+    },
+    "defect_type": {
+     "edge_case": 1
+    },
+    "how_missed": {
+     "no_human_review": 1
+    },
+    "severity": {
+     "minor": 1
+    }
+   },
+   "strict_baseline:bad_merge": {
+    "coded": 60,
+    "confirmed": {
+     "hi": 0.6226,
+     "k": 30,
+     "lo": 0.3774,
+     "n": 60,
+     "p": 0.5
+    },
+    "defect_type": {
+     "build_ci": 1,
+     "config_dependency": 1,
+     "documentation": 2,
+     "edge_case": 5,
+     "logic": 12,
+     "other": 2,
+     "regression": 2,
+     "security": 2,
+     "test_only": 3
+    },
+    "how_missed": {
+     "approved_without_comments": 2,
+     "environment_specific": 4,
+     "no_human_review": 8,
+     "no_tests": 2,
+     "outside_diff": 2,
+     "review_missed_defect": 2,
+     "tests_insufficient": 10
+    },
+    "severity": {
+     "build_ci": 5,
+     "degraded": 16,
+     "minor": 6,
+     "user_facing": 3
+    }
+   },
+   "strict_baseline:loose_only": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.2361,
+     "k": 1,
+     "lo": 0.0089,
+     "n": 20,
+     "p": 0.05
+    },
+    "defect_type": {
+     "edge_case": 1
+    },
+    "how_missed": {
+     "tests_insufficient": 1
+    },
+    "severity": {
+     "minor": 1
+    }
+   },
+   "strict_baseline:reworked_control": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.2361,
+     "k": 1,
+     "lo": 0.0089,
+     "n": 20,
+     "p": 0.05
+    },
+    "defect_type": {
+     "test_only": 1
+    },
+    "how_missed": {
+     "no_human_review": 1
+    },
+    "severity": {
+     "build_ci": 1
+    }
+   }
+  },
+  "rater2": {
+   "agent:bad_merge": {
+    "coded": 0,
+    "confirmed": null,
+    "defect_type": {},
+    "how_missed": {},
+    "severity": {}
+   },
+   "agent:loose_only": {
+    "coded": 0,
+    "confirmed": null,
+    "defect_type": {},
+    "how_missed": {},
+    "severity": {}
+   },
+   "agent:reworked_control": {
+    "coded": 0,
+    "confirmed": null,
+    "defect_type": {},
+    "how_missed": {},
+    "severity": {}
+   },
+   "strict_baseline:bad_merge": {
+    "coded": 0,
+    "confirmed": null,
+    "defect_type": {},
+    "how_missed": {},
+    "severity": {}
+   },
+   "strict_baseline:loose_only": {
+    "coded": 0,
+    "confirmed": null,
+    "defect_type": {},
+    "how_missed": {},
+    "severity": {}
+   },
+   "strict_baseline:reworked_control": {
+    "coded": 0,
+    "confirmed": null,
+    "defect_type": {},
+    "how_missed": {},
+    "severity": {}
+   }
+  },
+  "rater2_ai": {
+   "agent:bad_merge": {
+    "coded": 60,
+    "confirmed": {
+     "hi": 0.559,
+     "k": 26,
+     "lo": 0.3157,
+     "n": 60,
+     "p": 0.4333
+    },
+    "defect_type": {
+     "build_ci": 1,
+     "edge_case": 10,
+     "logic": 4,
+     "performance": 3,
+     "regression": 4,
+     "test_only": 4
+    },
+    "how_missed": {
+     "approved_without_comments": 1,
+     "ci_failing_at_merge": 1,
+     "environment_specific": 9,
+     "no_human_review": 8,
+     "outside_diff": 2,
+     "review_missed_defect": 2,
+     "unclear": 3
+    },
+    "severity": {
+     "build_ci": 5,
+     "degraded": 9,
+     "minor": 2,
+     "user_facing": 10
+    }
+   },
+   "agent:loose_only": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.301,
+     "k": 2,
+     "lo": 0.0279,
+     "n": 20,
+     "p": 0.1
+    },
+    "defect_type": {
+     "edge_case": 2
+    },
+    "how_missed": {
+     "no_human_review": 1,
+     "review_missed_defect": 1
+    },
+    "severity": {
+     "user_facing": 2
+    }
+   },
+   "agent:reworked_control": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.2361,
+     "k": 1,
+     "lo": 0.0089,
+     "n": 20,
+     "p": 0.05
+    },
+    "defect_type": {
+     "performance": 1
+    },
+    "how_missed": {
+     "approved_without_comments": 1
+    },
+    "severity": {
+     "degraded": 1
+    }
+   },
+   "strict_baseline:bad_merge": {
+    "coded": 60,
+    "confirmed": {
+     "hi": 0.5911,
+     "k": 28,
+     "lo": 0.3463,
+     "n": 60,
+     "p": 0.4667
+    },
+    "defect_type": {
+     "build_ci": 1,
+     "config_dependency": 1,
+     "crash": 2,
+     "documentation": 2,
+     "edge_case": 7,
+     "logic": 7,
+     "other": 1,
+     "regression": 2,
+     "security": 2,
+     "test_only": 3
+    },
+    "how_missed": {
+     "approved_without_comments": 2,
+     "environment_specific": 6,
+     "no_human_review": 8,
+     "outside_diff": 1,
+     "review_missed_defect": 10,
+     "unclear": 1
+    },
+    "severity": {
+     "build_ci": 4,
+     "degraded": 4,
+     "minor": 7,
+     "user_facing": 13
+    }
+   },
+   "strict_baseline:loose_only": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.3604,
+     "k": 3,
+     "lo": 0.0524,
+     "n": 20,
+     "p": 0.15
+    },
+    "defect_type": {
+     "build_ci": 1,
+     "edge_case": 2
+    },
+    "how_missed": {
+     "no_human_review": 1,
+     "outside_diff": 1,
+     "review_missed_defect": 1
+    },
+    "severity": {
+     "build_ci": 1,
+     "minor": 2
+    }
+   },
+   "strict_baseline:reworked_control": {
+    "coded": 20,
+    "confirmed": {
+     "hi": 0.2361,
+     "k": 1,
+     "lo": 0.0089,
+     "n": 20,
+     "p": 0.05
+    },
+    "defect_type": {
+     "test_only": 1
+    },
+    "how_missed": {
+     "no_human_review": 1
+    },
+    "severity": {
+     "build_ci": 1
+    }
+   }
+  }
+ },
+ "rows": 200
+}
